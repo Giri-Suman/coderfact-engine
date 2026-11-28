@@ -1,163 +1,162 @@
 # AI Agents in Python: Build One Tonight Without LangChain Bloat
 
-_Stop overcomplicating state machines—here is how a while loop and tool calls actually work._
+_Stop overcomplicating agents with massive frameworks. A while loop and tools are all you actually need._
 
 ## Scroll-stopping hooks
 
-**Hook 1.** I spent three hours debugging a framework abstraction just to realize an AI agent is literally a while loop with tool calls.
+**Hook 1.** Most tutorials make AI agents look like dark magic with 40-class LangChain dependency trees, but an agent is literally just an LLM sitting inside a while loop.
 
-**Hook 2.** You do not need a 50MB framework to build an AI agent—you just need Python, a system prompt, and a loop.
+**Hook 2.** Spent 3 hours debugging an agent framework last night before deleting the whole repo and writing 45 lines of plain Python that beat it.
 
-**Hook 3.** Most AI agent tutorials sell you complex DAG abstractions before you even understand how a model decides to execute a function.
+**Hook 3.** The secret to building reliable AI agents isn't fancy orchestration—it's writing idiot-proof Python functions with clean docstrings.
 
-**Hook 4.** If your agent crashes every time it gets a bad JSON response, your prompt isn't the problem—your loop is.
+**Hook 4.** If you know how to write a Python dictionary and a basic function call, you already know 90% of agent architecture.
 
-**Hook 5.** Wrote an AI agent at 1am last night using zero agent frameworks. It works better than the bloatware I was using last week.
+**Hook 5.** Stop reaching for 500-page agent SDKs when all you want is an LLM that knows how to read your local files.
 
 ## 7 tips that actually move the needle
 
-### Tip 1. Use the official `google-genai` SDK over heavy wrapper libraries.
-_Why it matters:_ Wrapper frameworks hide the raw API response structure, making function-call debugging an absolute nightmare.
+### Tip 1. Use the official OpenAI SDK with Pydantic for strict schema validation instead of raw dicts.
+_Why it matters:_ It forces the model to emit arguments that match your Python types exactly, killing runtime KeyError bugs.
 
 ```python
-from google import genai
-client = genai.Client()
-response = client.models.generate_content(model='gemini-2.5-flash', contents='Hi')
+from pydantic import BaseModel
+class SearchInput(BaseModel):
+    query: str
 ```
 
-### Tip 2. Define tools with strict Python type hints and explicit docstrings.
-_Why it matters:_ Gemini reads your function's docstring and type annotations to figure out when and how to invoke it.
+### Tip 2. Map function calls through a simple dispatch dictionary instead of messy if-else chains.
+_Why it matters:_ It keeps your tool execution logic decoupled from the actual agent loop.
+
+```
+TOOL_MAP = {'fetch_weather': get_weather, 'run_sql': query_db}
+result = TOOL_MAP[tool_name](**arguments)
+```
+
+### Tip 3. Set an explicit max_iterations counter in your while loop.
+_Why it matters:_ Without a hard break, a confused model will burn your entire API quota in an infinite loop while you grab water.
+
+```
+for _ in range(5):
+    # agent step
+else: raise RuntimeError('Agent hit loop limit')
+```
+
+### Tip 4. Write exhaustive docstrings for your tools because the LLM reads them as system prompts.
+_Why it matters:_ The quality of the tool description dictates whether the agent calls it accurately or completely hallucinates inputs.
 
 ```python
-def get_user_orders(user_id: str) -> list:
-    """Fetches active order IDs for a given user UUID."""
-    return ["ord_123", "ord_456"]
+def fetch_order(order_id: int):
+    '''Fetch order status by integer ID. Never pass order names here.'''
 ```
 
-### Tip 3. Pass Python functions directly inside the `tools` config parameter.
-_Why it matters:_ The SDK automatically converts raw functions into OpenAPI-compliant JSON schemas for the model.
+### Tip 5. Append the tool execution result back into the messages list with role: 'tool'.
+_Why it matters:_ The LLM needs to see its own past function call and the returned payload to decide its next step.
 
 ```
-config = {'tools': [get_user_orders]}
-response = client.models.generate_content(model='gemini-2.5-flash', contents=prompt, config=config)
+messages.append({'role': 'tool', 'tool_call_id': call.id, 'content': str(result)})
 ```
 
-### Tip 4. Inspect `response.candidates[0].function_calls` to catch execution requests.
-_Why it matters:_ Models don't run code—they return execution requests that your Python code must evaluate.
+### Tip 6. Use python-dotenv to isolate keys instead of hardcoding API secrets inside scripts.
+_Why it matters:_ You will inevitably commit your test script to GitHub at 2am if you do not use an env file.
 
 ```python
-if response.function_calls:
-    call = response.function_calls[0]
-    print(call.name, call.args)
+from dotenv import load_dotenv
+load_dotenv()
 ```
 
-### Tip 5. Map function names to actual callables using a dictionary lookup.
-_Why it matters:_ It avoids dangerous `eval()` calls and makes tool routing completely explicit.
+### Tip 7. Pin model temperature to 0.0 or 0.2 when executing tools.
+_Why it matters:_ Creativity is the enemy of structured arguments—low temperature stops the model from inventing parameters.
 
 ```
-TOOL_MAP = {'get_user_orders': get_user_orders}
-result = TOOL_MAP[call.name](**call.args)
-```
-
-### Tip 6. Append tool execution responses back into the conversation history.
-_Why it matters:_ The model needs to see the tool's output to formulate its final natural language answer.
-
-```
-history.append({'role': 'tool', 'parts': [result]})
-```
-
-### Tip 7. Cap your execution loop with an explicit `max_iters` safe stop.
-_Why it matters:_ Prevents infinite loops and drained API credits when a tool continuously returns unexpected output.
-
-```
-for _ in range(MAX_ITERS):
-    # run agent loop
-    break
+client.chat.completions.create(model='gpt-4o-mini', temperature=0.0, tools=tools)
 ```
 
 ## Step-by-step procedure
 
-### 1. Step 1: Install the native SDK and set environment keys
-Grab the latest SDK via pip and export your key so the client picks it up automatically.
+### 1. Install the official OpenAI package and python-dotenv
+Keep your environment clean—avoid kitchen-sink wrapper frameworks.
 
 ```python
-pip install google-genai
-export GEMINI_API_KEY="your_key_here"
+pip install openai python-dotenv
 ```
 
-### 2. Step 2: Define your core Python tools
-Write clean standard functions with clear type hints—these act as the agent's hands.
+### 2. Define a plain Python function and its JSON schema
+Write the actual logic you want the agent to execute, plus the schema describing it to the model.
 
 ```python
-def fetch_weather(city: str) -> str:
-    """Returns current weather for a city."""
-    return f"Sunny, 28C in {city}"
+def get_word_length(word: str) -> int:
+    return len(word)
+
+tools = [{'type': 'function', 'function': {'name': 'get_word_length', 'description': 'Get length of a word', 'parameters': {'type': 'object', 'properties': {'word': {'type': 'string'}}, 'required': ['word']}}}]
 ```
 
-### 3. Step 3: Instantiate the client and register tools
-Pass the Python functions directly to the generation config.
+### 3. Set up your tool execution registry
+Create a mapping between the tool's string name and the local Python function.
 
 ```python
-from google import genai
-client = genai.Client()
-tools = [fetch_weather]
+import json
+available_tools = {'get_word_length': get_word_length}
 ```
 
-### 4. Step 4: Build the execution loop
-Handle the back-and-forth loop between model tool calls and local Python execution.
+### 4. Build the execution loop
+Call the API, check if it wants to use a tool, run it if requested, and feed the answer back.
 
 ```python
-def run_agent(prompt):
-    messages = [prompt]
-    while True:
-        res = client.models.generate_content(model='gemini-2.5-flash', contents=messages, config={'tools': tools})
-        if not res.function_calls:
-            return res.text
-        for call in res.function_calls:
-            out = fetch_weather(**call.args)
-            messages.append({'role': 'tool', 'parts': [out]})
+messages = [{'role': 'user', 'content': 'How many letters in supercalifragilistic?'}]
+while True:
+    res = client.chat.completions.create(model='gpt-4o-mini', messages=messages, tools=tools)
+    msg = res.choices[0].message
+    messages.append(msg)
+    if not msg.tool_calls:
+        print(msg.content)
+        break
+    for call in msg.tool_calls:
+        fn = available_tools[call.function.name]
+        out = fn(**json.loads(call.function.arguments))
+        messages.append({'role': 'tool', 'tool_call_id': call.id, 'content': str(out)})
 ```
 
-### 5. Step 5: Execute an end-to-end multi-step task
-Ask a query that requires tool use and print the final computed output.
+### 5. Run the script and verify tool execution
+Watch your terminal output—the agent will hit the Python function, get the true string length, and output the final verified answer instead of guessing.
 
-```python
-print(run_agent("What is the weather in Kolkata right now?"))
+```
+python agent.py
 ```
 
 ## The mistake almost everyone makes
 
-> ⚠️  Writing docstrings without detailing parameter formats. If your docstring just says 'gets data', Gemini will guess argument formats and pass dirty inputs. Fix it by documenting what each argument expects directly inside the docstring.
+> ⚠️  Passing tool outputs back as stringified messy objects or forgetting to include the original assistant message with the tool_calls field before the tool response. If you don't keep that exact conversation history intact, the OpenAI API throws an immediate 400 invalid message sequence error.
 
 ## X / Twitter thread (copy-paste ready)
 
-**1/** Building your first AI agent doesn't require a 50MB orchestration framework.
+**1/** You don't need a heavy framework to build an AI agent in Python. Here is the entire architecture in 5 tweets.
 
-**2/** At its core, an AI agent is just a model inside a loop that decides when to trigger standard Python functions.
+**2/** Last night I deleted 200 lines of boilerplate orchestration code and replaced it with a plain while loop. It works 10x better.
 
-**3/** First, write plain Python functions with type hints and explicit docstrings. Gemini reads these docstrings as its tool specs.
+**3/** Step 1: Write ordinary Python functions. Write clean docstrings—the LLM reads those descriptions to figure out how to call them.
 
-**4/** Pass those functions directly to `client.models.generate_content(..., config={'tools': [my_func]})` using the google-genai SDK.
+**4/** Step 2: Pass your tools to client.chat.completions.create(). Map the returned tool call name directly to a local Python dictionary.
 
-**5/** Catch `res.function_calls`, execute the function locally in Python, and append the result back to your chat history.
+**5/** Step 3: Run the function, grab the string output, and push it straight back into your messages array with role: 'tool'.
 
-**6/** Stop over-engineering your tools. Write a basic loop tonight and save yourself hours of framework debugging.
+**6/** Loop until tool_calls is empty, then break. That's the whole agent pattern. Stop installing bloated wrappers for a while loop.
 
 ## LinkedIn version
 
-I stayed up until 1am last night trying to debug a simple AI agent task.
+It was 1:15 AM last night when I finally admitted defeat with an agent framework I won't name. I just wanted a simple script to check a directory, read some files, and format a report. Instead, I had five nested abstraction layers, two broken dependencies, and zero working tools.
 
-The framework I was using had wrapped everything in so many layers of abstractions, state graphs, and custom schemas that I couldn't even see the raw API requests anymore. It took me two hours to realize the model was just returning a malformed tool call that the framework was silently dropping.
+So I nuked the virtualenv and started over with nothing but the official OpenAI SDK and standard Python.
 
-I scrapped the whole setup, opened a clean file, and wrote a raw agent using just the standard SDK and Python's built-in control flow. 
+Turns out, an AI agent isn't a complex architectural beast. It's an LLM inside a while loop. You give the model a user prompt and a list of tool definitions. The model checks your tools and says, "Hey, run this function with these arguments." You execute the function in Python, push the result back into your conversation list, and ask the model what to do next.
 
-Turns out, an AI agent isn't magic—it's a while loop. You pass your Python functions into the model call, check if the model requested a tool call, run the function locally with those arguments, and feed the output back to the model until it gives you a final string response.
+Once the model has enough info to answer your prompt, it skips the tool call, sends a regular reply, and your loop breaks. That's literally the entire engine. No heavy wrappers, no mysterious runtime crashes, and full control over error handling.
 
-Stop reaching for heavy frameworks before you build one from scratch. You'll save hours of debugging and actually understand what your code is doing under the hood.
+Before you import another giant orchestrator for your next internal automation, try building it with 40 lines of pure Python first. You'll understand how it works under the hood and save yourself a ton of late-night head scratching.
 
-#python #ai #developer #automation #coding
+#python #automation #softwareengineering #devtools
 
-_Tags: python, tutorial, ai, developer_
+_Tags: python, aiagents, automation, coding_
 
 ---
 *By Suman Giri — built with the CoderFact engine.*
