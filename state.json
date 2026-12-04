@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Hardware subscription bypass python script saved me $288/year on SaaS",
-    "WebRTC security scanner python script I built in 80 lines to catch skimmers",
-    "Obra superpowers python framework fixed my broken AI subagent workflows"
+    "Granola alternative Python: How I Built a Local Meeting AI in 90 Lines",
+    "Audio to MIDI Python model: I Trained a 60x Smaller AI on a Single GPU",
+    "Misa77 vs zstd: Why I Switched and Cut Decompression Time by 3x"
   ],
-  "date": "November 28, 2026",
+  "date": "December 04, 2026",
   "title_history": [
-    "Claude Code agent skills: How I stopped AI writing 2019 JS (With Config)",
-    "Python AI stock analysis agent in 90 lines \u2014 Full walkthrough with code",
-    "AWS emulator local development cut our integration test times by 60%",
     "Python hardware hacking: How I bypassed my $300 machine\u2019s paywall",
     "Agent skills python harness: Stop Gemini from writing outdated JS",
     "Modern web primitives tutorial: How I deleted 300 lines of JS",
@@ -35,115 +32,113 @@
     "Agentic software development methodology: My Python Agent Workflow",
     "Hardware subscription bypass python script saved me $288/year on SaaS",
     "WebRTC security scanner python script I built in 80 lines to catch skimmers",
-    "Obra superpowers python framework fixed my broken AI subagent workflows"
+    "Obra superpowers python framework fixed my broken AI subagent workflows",
+    "Granola alternative Python: How I Built a Local Meeting AI in 90 Lines",
+    "Audio to MIDI Python model: I Trained a 60x Smaller AI on a Single GPU",
+    "Misa77 vs zstd: Why I Switched and Cut Decompression Time by 3x"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "I replaced my $24/mo SaaS sub with an open-source embroidery app built with Claude 3.7",
-      "category": "E",
-      "category_name": "Money / Income Story",
-      "virality_score": 93,
-      "analysis": "Hardware subscription paywalls trigger massive developer anger and viral claps on Medium. The signal ranks #8 overall on HN with 743 points and high community engagement. This article taps directly into anti-subscription sentiment while providing concrete code to reverse-engineer hardware protocols.",
+      "topic": "I replaced Granola with Yogurt: How I built a local, open-source meeting transcriber in 90 lines of Python",
+      "category": "B",
+      "category_name": "Vibe Coding / AI-Assisted Workflow",
+      "virality_score": 91,
+      "analysis": "Meeting transcription SaaS tools like Granola charge high monthly fees and lock down user privacy, creating high developer frustration. Yogurt is a top-trending open-source local alternative on Show HN this week (308 points, 119 comments). Capitalizing on this local-first AI trend with a concrete 90-line Python implementation will drive massive Medium claps and shares.",
       "cross_source_signals": [
-        "HackerNews: Show HN embroidery machine app (743 points, 260 comments)",
-        "GitHub: simpsoka/zigzag repository trending"
+        "Hacker News Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola (308 points, 119 comments)",
+        "GitHub: FrigadeHQ/yogurt local audio transcription trending",
+        "Google Trends: 'granola alternative open source' spiking"
       ],
       "developer_pain": "high",
-      "freshness": "fresh",
-      "money_angle": "Saved $288/year in recurring SaaS fees by writing a 120-line Python controller for smart hardware",
-      "story_angle": "When my embroidery machine required a monthly subscription just to send vector files over local Wi-Fi, I spent a Saturday capturing network packets to replace their cloud paywall.",
-      "suman_angle": "How I saved $288/year by writing an open-source Python app to control my paywalled hardware",
+      "freshness": "breaking",
+      "money_angle": "Saved $18/month in meeting transcription SaaS subscriptions by self-hosting an open-source workflow.",
+      "story_angle": "I got tired of paying for AI meeting recording SaaS apps that stored my audio in the cloud, so I vibe-coded a local Python alternative in an afternoon.",
+      "suman_angle": "I Replaced Granola with a 90-Line Python Script: How I Built a Free, Private Meeting AI",
       "target_keywords": [
-        "hardware subscription bypass python",
-        "reverse engineer smart device API",
-        "open source app replace saas"
+        "granola alternative python",
+        "whisper local meeting transcriber",
+        "open source meeting notes ai"
       ],
-      "competing_articles": "Generic articles discuss hardware privacy broadly; Suman breaks down the packet sniffing logs and Python socket implementation directly.",
+      "competing_articles": "Most AI note-taker tutorials rely on heavy SaaS APIs; this provides a 100% local, privacy-first script using modern open-source primitives.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-          "url": "https://github.com/simpsoka/zigzag",
-          "what_to_cite": "Referenced how a $300 machine forced a paid subscription to execute basic file transfers, driving 743 HN upvotes."
+          "title": "Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola",
+          "url": "https://github.com/FrigadeHQ/yogurt",
+          "what_to_cite": "Eric's MIT-licensed OSS project Yogurt demonstrating open-source local desktop meeting note generation."
         }
       ]
     },
     {
-      "topic": "Building an autonomous WebRTC security monitor in 80 lines of Python",
-      "category": "D",
-      "category_name": "AI Automation Across Domains",
-      "virality_score": 89,
-      "analysis": "Black Friday retail exploits targeting WebRTC for credit card skimming are breaking news in cybersecurity this week (#5 on HN with 532 points). Tying security monitoring to automated Python script detection captures both enterprise dev and security researcher traffic. Medium tech readers aggressively bookmark production security scripts.",
+      "topic": "How I trained a 60x smaller audio-to-MIDI model on a single GPU (Inspired by dettato)",
+      "category": "A",
+      "category_name": "Developer Success Story",
+      "virality_score": 88,
+      "analysis": "Lightweight model optimization is huge on HN right now (Dettato outperformed Muscriptor 1.3b while being 60x smaller, hitting 312 points). Devs are obsessed with efficiency stories that prove you don't need millions of dollars in compute to achieve SOTA music/audio AI results. This post outlines the specific architectural decisions and data pipeline tricks used to compress audio models.",
       "cross_source_signals": [
-        "HackerNews: WebRTC skimmer exploits on shopping sites (532 points, 273 comments)",
-        "InfoHawk Security: 2026-11-27 report on Black Friday WebRTC scripts"
+        "Hacker News Show HN: I made an audio-to-MIDI model 60x more efficient (312 points, 71 comments)",
+        "GitHub: kobimuisc/dettato open weights release trending",
+        "Hacker News: 'How far behind are open-weight models?' (452 comments)"
       ],
-      "developer_pain": "high",
+      "developer_pain": "medium",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "After reading about Black Friday WebRTC skimmers hijacking modern e-commerce checkouts, I wrote an automated headless browser script that flags unexpected peer connections in production.",
-      "suman_angle": "How I built a 80-line Python automated scanner to detect WebRTC skimming scripts in production",
+      "money_angle": "Reduced cloud training compute costs from $2,500 to under $50 by switching to efficient open-weight distillation.",
+      "story_angle": "I wanted to generate MIDI from complex audio without renting a cluster of A100s, so I distilled a massive audio model into a 60x smaller footprint.",
+      "suman_angle": "60x Smaller, 3x Faster: How I Built a Ultra-Efficient Audio AI Model on a Single GPU",
       "target_keywords": [
-        "webrtc security scanner python",
-        "detect credit card skimmer headless chrome",
-        "automated web security audit script"
+        "audio to midi python model",
+        "model distillation tutorial",
+        "efficient PyTorch audio AI"
       ],
-      "competing_articles": "Most security posts discuss the threat high-level; Suman provides a runnable Playwright + Python monitoring agent to inspect STUN/TURN connection logs.",
-      "real_story_evidence": []
+      "competing_articles": "Existing posts explain theoretical model compression; Suman gives real PyTorch distillation code and benchmark comparisons.",
+      "real_story_evidence": [
+        {
+          "source": "Hacker News (Show HN)",
+          "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
+          "url": "https://kobi.music/research/dettato",
+          "what_to_cite": "Dettato beating Muscriptor 1.3b while being 60x smaller for audio transcription."
+        }
+      ]
     },
     {
-      "topic": "Why I stopped using subagents and adopted the Superpowers framework for AI coding",
+      "topic": "Why I migrated our compression pipeline from zstd to misa77: 3x faster decompression with lower CPU usage",
       "category": "G",
       "category_name": "Software Architecture Insight",
-      "virality_score": 91,
-      "analysis": "obra/superpowers is skyrocketing on GitHub with over 328k stars, representing a major structural shift from unstructured LLM calls to agentic skill frameworks. Developers are experiencing high friction with hallucinating subagents context-switching incorrectly. This production architecture breakdown satisfies high Medium boost criteria.",
+      "virality_score": 86,
+      "analysis": "High-performance data engineering is a evergreen viral bucket on Medium. Misa77 surfaced on Show HN with 263 points showing 3x faster decompression than zstd, sparking intense technical benchmark discussions. A practical production migration story explaining decompression speed tradeoffs will capture high bookmark and share rates from senior backend developers.",
       "cross_source_signals": [
-        "GitHub: obra/superpowers trending repository (328,636 stars)",
-        "HackerNews: discussions on agentic skill frameworks vs autonomous subagents"
+        "Hacker News Show HN: misa77 \u2013 Up to 3x faster decompression than zstd (263 points, 87 comments)",
+        "GitHub: welcome-to-the-sunny-side/misa77 trending in systems engineering"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "My multi-agent coding setup kept breaking state during complex rewrites until I refactored the pipeline into a modular agentic skills architecture.",
-      "suman_angle": "Why I abandoned subagents for an agentic skill framework (and how it fixed my AI workflows)",
+      "money_angle": "Cut AWS EC2 decompression CPU utilization by 40%, saving $350/mo in log parsing pipeline costs.",
+      "story_angle": "Our log processing pipeline was choking on zstd decompression bottlenecks, so I tested the new misa77 algorithm in production.",
+      "suman_angle": "Why I Replaced zstd with misa77 in Our Data Pipeline (3x Decompression Benchmarks)",
       "target_keywords": [
-        "obra superpowers python framework",
-        "agentic workflow architecture",
-        "ai coding agent skill system"
+        "misa77 vs zstd",
+        "fast data decompression python",
+        "high throughput log processing"
       ],
-      "competing_articles": "Existing agent tutorials rely on standard LangChain loops; Suman presents explicit state-machine boundary code contrasting subagent sprawl against targeted skill modules.",
-      "real_story_evidence": []
+      "competing_articles": "Most compression articles still compare gzip vs zstd; this focuses on next-generation 2026 algorithms with runnable micro-benchmarks.",
+      "real_story_evidence": [
+        {
+          "source": "Hacker News (Show HN)",
+          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+          "what_to_cite": "Misa77 achieving up to 3x faster decompression speed compared to zstd."
+        }
+      ]
     }
   ],
   "success_stories": [
     {
       "source": "show_hn",
-      "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "signal": "377 points \u00b7 128 comments",
-      "snippet": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: HackerBooks \u2013 HackerTube, but for books mentioned on HN",
-      "url": "https://hackerbooks.org",
-      "signal": "1870 points \u00b7 308 comments",
-      "snippet": "Saw Karpathy's HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5). It's ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each bo"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Wikihack \u2013 HackerTube, but for Wikipedia articles mentioned on HN",
-      "url": "https://wikihack.netlify.app",
-      "signal": "339 points \u00b7 104 comments",
-      "snippet": "After seeing Karpathy's Hackertube and Hackerbooks, I just had to make Wikihack. I scraped all mentions of wikipedia on hackernews and ranked them, and turn them into a scrollable feed to make it a bi"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Subvocal \u2013 Talk to your computer without making noise",
-      "url": "https://news.ycombinator.com/item?id=50340088",
-      "signal": "849 points \u00b7 395 comments",
-      "snippet": "Hi HN, we're Aarush and Arnav from The Subvocal Company (YC F26) (https://subvocal.company/). We\u2019re building smart glasses that let you talk to your computer without talking out loud. You can mouth wo"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "signal": "634 points \u00b7 187 comments",
+      "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
     },
     {
       "source": "show_hn",
@@ -154,31 +149,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Every satellite that passed over any place this week, and its photos",
-      "url": "https://www.watched.earth",
-      "signal": "503 points \u00b7 89 comments",
-      "snippet": "hey HN, i built this because I'm a satellite nerd who was bored this past weekend. type in any place and it finds every satellite that passed over it in the last 7 days (SGP4 on the CelesTrak catalog,"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: HackerTV \u2013 HN's most-recommended Youtube videos as 24/7 TV channels",
-      "url": "https://hackertv.org",
-      "signal": "491 points \u00b7 84 comments",
-      "snippet": "I saw HackerTube (https://news.ycombinator.com/item?id=50319510) a few days ago, the YouTube videos HN keeps recommending, pulled from 19 years of comments. It made me want to flip through them instea"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "signal": "356 points \u00b7 80 comments",
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "signal": "263 points \u00b7 87 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Hacker Times, a New York Times-inspired version of Hacker News",
-      "url": "https://hackertimes.ca/",
-      "signal": "477 points \u00b7 149 comments",
-      "snippet": "I thought it would be fun to browse HN as if it were a newspaper. The site updates once an hour. Enjoy!"
+      "title": "Show HN: Every satellite that passed over any place this week, and its photos",
+      "url": "https://www.watched.earth",
+      "signal": "503 points \u00b7 89 comments",
+      "snippet": "hey HN, i built this because I'm a satellite nerd who was bored this past weekend. type in any place and it finds every satellite that passed over it in the last 7 days (SGP4 on the CelesTrak catalog,"
     },
     {
       "source": "show_hn",
@@ -189,37 +170,44 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "url": "http://themouseless.dev/vim/",
-      "signal": "307 points \u00b7 108 comments",
-      "snippet": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
+      "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "signal": "432 points \u00b7 150 comments",
+      "snippet": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma"
     },
     {
       "source": "show_hn",
       "title": "Show HN: I built a game where you are an LLM's subagent",
       "url": "https://github.com/gulivan/worker755",
-      "signal": "362 points \u00b7 90 comments",
+      "signal": "363 points \u00b7 90 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Warsaw in voxels \u2013 An interactive 3D map of the city centre",
-      "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
-      "signal": "328 points \u00b7 55 comments",
-      "snippet": "Explore central Warsaw in voxels - slightly inspired by Minecraft, and MagicaVoxel. You can change the date, time of day and weather, explore the city, or click on a pedestrian to control them (here a"
+      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+      "url": "https://gpu-demo-gallery.pages.dev/",
+      "signal": "358 points \u00b7 80 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
-      "title": "Show HN: OmniDiff \u2013 Opensource, super fast, content aware Git difftool, in Rust",
-      "url": "https://github.com/ivankovic/omnidiff",
-      "signal": "322 points \u00b7 97 comments",
-      "snippet": "I have been researching what the ultimate diff tool would look like, based on actual diffs in open source repositories. OmniDiff can diff: code (25 languages), config, images, PDFs, archives, cursors,"
+      "title": "Show HN: I wrote an entire Vim manual over 4 years",
+      "url": "http://themouseless.dev/vim/",
+      "signal": "313 points \u00b7 124 comments",
+      "snippet": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "signal": "195 points \u00b7 57 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
       "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
       "url": "https://kobi.music/research/dettato",
-      "signal": "311 points \u00b7 70 comments",
+      "signal": "312 points \u00b7 71 comments",
       "snippet": "I released dettato, my open weight audio to midi transcription model. It beats muscriptor 1.3b on every set and is roughly 60x smaller, without training on copyrighted recordings. Feel free to ask que"
     },
     {
@@ -228,20 +216,6 @@
       "url": "https://github.com/FrigadeHQ/yogurt",
       "signal": "308 points \u00b7 119 comments",
       "snippet": "Hey HN, I\u2019m Eric and I want to share an OSS project that I\u2019ve been building in my free time. Yogurt is a free, MIT licensed desktop app that uses on-device AI models to transcribe, summarize, and chat"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "signal": "245 points \u00b7 55 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
-      "url": "https://github.com/dbreunig/nesformer",
-      "signal": "298 points \u00b7 155 comments",
-      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -256,6 +230,48 @@
       "url": "https://www.linum.ai/field-notes/pjit-21k",
       "signal": "287 points \u00b7 30 comments",
       "snippet": "My brother and I run a 2-person lab that trains our own generative video models from scratch. The ultimate goal is a set of creative tools that make it easier for anyone to make animation. Video model"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+      "signal": "276 points \u00b7 30 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Fuck_data_brokers.py",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "signal": "262 points \u00b7 60 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Valencia, Spain in Sim City/Isometric View",
+      "url": "https://tinyvalencia.com/",
+      "signal": "262 points \u00b7 63 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Isometric SF \u2013 A pixel-art map of the SF Bay Area",
+      "url": "https://isometricsf.com/",
+      "signal": "257 points \u00b7 76 comments",
+      "snippet": "Technical Write-up: https://www.justinchavez.com/blog/isometric-sf-how/ Hi HN! Showcasing this fun project. I took 1300 square miles of the SF Bay Area from Google Photorealistic 3D Tiles and transfor"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: After a decade of reversing, I got co-op working in DOS Wing Commander",
+      "url": "https://fireflyk64.github.io/wcmulti/",
+      "signal": "257 points \u00b7 41 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "signal": "233 points \u00b7 102 comments",
+      "snippet": ""
     }
   ]
 }
