@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Rust Pandoc alternative: The 9MB tool that cut my PDF builds 15x",
-    "Vibe coding tips: Cursor wrote 2019 JS until I injected Web APIs",
-    "Python multi agent framework: I built one in 85 lines with code"
+    "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
+    "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
+    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)"
   ],
-  "date": "December 05, 2026",
+  "date": "December 08, 2026",
   "title_history": [
-    "Smart device subscription bypass: I wrote an 80-line Python controller",
-    "Whisper CLI AI agent: I built a silent speech terminal in 70 lines",
-    "Satellite tracking Vanilla JS: How I built a real-time tracker in 80 lines",
     "DeepSeek V3 Jax: I Built the Architecture in 200 Lines of Code",
     "Chrome DevTools MCP: Stop Copy-Pasting Debug Errors to Your AI Agent",
     "Bypass Hardware Subscriptions: How I Built My Own Controller App",
@@ -35,100 +32,103 @@
     "Misa77 vs zstd: Why I Switched and Cut Decompression Time by 3x",
     "Rust Pandoc alternative: The 9MB tool that cut my PDF builds 15x",
     "Vibe coding tips: Cursor wrote 2019 JS until I injected Web APIs",
-    "Python multi agent framework: I built one in 85 lines with code"
+    "Python multi agent framework: I built one in 85 lines with code",
+    "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
+    "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
+    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "How I Built a 9 MB Drop-In Pandoc Replacement in Rust That Compiles PDFs Without TeX",
-      "category": "A",
-      "category_name": "Developer Success Story",
-      "virality_score": 93,
-      "analysis": "Medium tech readers are obsessed with ultra-lightweight Rust tools taking on bloated legacy software stacks. The benchmark claim of replacing a 195 MB Haskell binary with a 9.3 MB Rust tool\u2014and eliminating the multi-gigabyte TeX dependency for PDFs\u2014is a massive virality hook. It strikes the perfect chord between performance engineering, rust hype, and pragmatic build times.",
+      "topic": "I replaced Pandoc with Weavon (a 9.3 MB Rust CLI) and cut my automated PDF build times from 45s to 3s",
+      "category": "G",
+      "category_name": "Software Architecture Insight",
+      "virality_score": 91,
+      "analysis": "This addresses a major pain point for developers using document generation pipelines\u2014heavy Haskell/TeX dependencies like Pandoc (195 MB) vs light, fast Rust alternatives. Weavon surged to the top of Show HN this week with 350+ points for offering drop-in Pandoc 3.13 compatibility in 9.3 MB without requiring a TeX installation. Suman can document benchmark performance and real pipeline trade-offs.",
       "cross_source_signals": [
-        "Hacker News: Show HN Weavon reached 307 points and 136 comments",
-        "GitHub: weavon/weavon fast-growing repository",
-        "Google Search: Rising query 'convert markdown to pdf without latex rust'"
+        "Hacker News Show HN: Weavon Rust drop-in replacement for Pandoc (350 points, 174 comments)",
+        "GitHub: weavon/weavon repository trending",
+        "Developer Pain: slow PDF rendering pipelines and heavy docker image sizes"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "Saved $120/mo in CI/CD container build costs and reduced PDF build timeouts from 45s to 900ms",
-      "story_angle": "I got sick of pulling a 2GB TeX Live Docker image just to generate PDF invoices, so I built a 9MB Rust binary that does it 15x faster.",
-      "suman_angle": "How I Cut My PDF Build Times by 15x With a 9MB Rust Tool (And Ditched TeX Live Forever)",
+      "money_angle": "Reduced CI/CD build minutes and server memory costs by 80%",
+      "story_angle": "My document generation pipeline was bloated with a 200MB Pandoc binary and LaTeX environment, so I benchmarked Weavon to cut PDF compile times by 15x.",
+      "suman_angle": "Why I Switched My PDF Build Pipeline to Weavon and Cut Generation Time from 45s to 3s",
       "target_keywords": [
-        "rust pandoc alternative",
-        "fast pdf generation rust",
-        "convert markdown to pdf without tex"
+        "weavon rust",
+        "pandoc alternative rust",
+        "fast pdf generation python rust"
       ],
-      "competing_articles": "Most doc-gen articles recommend heavy headless Chrome setups or massive LaTeX containers. Suman provides a single native binary approach with benchmark comparisons.",
+      "competing_articles": "Most document generation tutorials force complex LaTeX installs; Suman gives a practical benchmark and setup script for modern Rust-based PDF workflows.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
           "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
           "url": "https://github.com/weavon/weavon",
-          "what_to_cite": "Replaced 195 MB Haskell Pandoc binary with 9.3 MB Rust code while executing 15-50x faster without needing TeX."
+          "what_to_cite": "9.3 MB Rust binary replacing 195 MB Pandoc while speeding up PDF generation by 15-50x without TeX."
         }
       ]
     },
     {
-      "topic": "Stop Prompting Your AI Agent on 2019 JavaScript: Injecting Modern Web Primitives via Agentic Tools",
+      "topic": "How I trained a 60x smaller audio-to-MIDI model on a single GPU using Dettato",
+      "category": "A",
+      "category_name": "Developer Success Story",
+      "virality_score": 88,
+      "analysis": "Small-footprint ML models are heavily trending in late 2026 as developers reject bloated multi-gigabyte models for localized tasks. Dettato achieved 312 points on HN by outperforming Muscriptor 1.3B while remaining 60x smaller and running comfortably on consumer GPUs. The post delivers actionable code showing how to set up audio transcription without massive VRAM costs.",
+      "cross_source_signals": [
+        "Hacker News Show HN: dettato audio-to-MIDI model (312 points, 71 comments)",
+        "GitHub/HuggingFace open weights release",
+        "Google Trends: local audio ML models rising"
+      ],
+      "developer_pain": "medium",
+      "freshness": "breaking",
+      "money_angle": "Saved $120/month on cloud GPU hosting by fitting inference onto a low-cost single GPU setup",
+      "story_angle": "I wanted fast audio-to-MIDI transcription without paying for high-tier cloud GPUs, so I integrated a model 60x smaller than Muscriptor 1.3B.",
+      "suman_angle": "How I Replaced a 1.3B Parameter Audio Model with a 60x Smaller Local AI (Full Python Code)",
+      "target_keywords": [
+        "dettato audio to midi",
+        "small ml model inference",
+        "local audio ai python"
+      ],
+      "competing_articles": "Existing posts focus on massive cloud LLMs; this provides concrete code for running ultra-efficient specialized models locally.",
+      "real_story_evidence": [
+        {
+          "source": "Hacker News (Show HN)",
+          "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
+          "url": "https://kobi.music/research/dettato",
+          "what_to_cite": "Dettato model outperforming Muscriptor 1.3b while being roughly 60x smaller."
+        }
+      ]
+    },
+    {
+      "topic": "Injecting Chrome Modern Web Guidance into Cursor to Stop AI Agents from Writing 2019 JavaScript",
       "category": "B",
       "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 91,
-      "analysis": "AI coding assistants like Cursor and Claude consistently default to outdated 2019 JavaScript patterns (like 50-line custom range selection scripts instead of native CSS.highlights). This post taps into the hottest 2026 vibe-coding trend: supplying custom instruction sets and skills directories to keep coding agents modern. It has high bookmark potential for devs tired of AI hallucinating legacy packages.",
+      "virality_score": 94,
+      "analysis": "Vibe coding with LLMs and Cursor is the single highest-performing topic cluster on Medium in 2026, but devs constantly complain about models defaulting to outdated 2019 patterns (e.g. polyfills, manual DOM diffing instead of modern CSS/JS APIs). Chrome's new 'modern-web-guidance' project on HN (449 points) provides system prompts to fix this exact issue. Suman can provide the exact prompt rules and diffs that modernize Cursor's code output.",
       "cross_source_signals": [
-        "Hacker News: Show HN Modern Web Guidance reached 449 points",
-        "GitHub: mattpocock/skills hit over 330k views/stars signal",
-        "Dev.to: High engagement around AI agent prompts and workflow optimization"
+        "Hacker News Show HN: Get your coding agent off ~2019 JavaScript (449 points, 146 comments)",
+        "GitHub: GoogleChrome/modern-web-guidance",
+        "Medium Search: vibe coding Cursor prompts"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
       "money_angle": "",
-      "story_angle": "I spent two hours watching Claude build a 100-line virtual scroll list before realizing browsers have native primitives for it\u2014so I built a ruleset to stop AI from writing 2019 JS.",
-      "suman_angle": "How I Stopped Cursor from Writing 2019 JavaScript by Injecting Modern Browser Primitives",
+      "story_angle": "I was tired of Cursor generating 50 lines of outdated JavaScript for features browsers support natively, so I injected Chrome's modern web primitives rules into my system prompt.",
+      "suman_angle": "How I Fixed Cursor's Outdated JS Code by Injecting Modern Web Rules (Before/After Diffs)",
       "target_keywords": [
-        "vibe coding tips cursor",
-        "modern web guidance ai agent",
-        "claude code prompt engineering"
+        "cursor ai prompt engineering",
+        "modern web guidance chrome",
+        "vibe coding javascript 2026"
       ],
-      "competing_articles": "Most AI coding tips offer basic system prompts. Suman gives an actionable configuration harness and exact diffs replacing multi-file dependencies with native APIs.",
+      "competing_articles": "Most Cursor guides just give generic vibe-coding hype; this article gives specific rules and diffs to drastically cleanly up generated frontend code.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
           "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
           "url": "https://github.com/GoogleChrome/modern-web-guidance",
-          "what_to_cite": "Browsers natively handle tasks like CSS.highlights instead of requiring 50 lines of custom JS or third-party npm packages."
-        }
-      ]
-    },
-    {
-      "topic": "Building a Subagent Execution Engine in Python: How I Made an Agent-Worker Protocol",
-      "category": "C",
-      "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 89,
-      "analysis": "Subagent orchestration is the primary technical hurdle developers face in late 2026. Moving beyond theoretical multi-agent posts, this article details a concrete, bidirectional messaging pattern between a orchestrator agent and specialized subagents, modeled after real-world subagent task delegation patterns.",
-      "cross_source_signals": [
-        "Hacker News: Show HN worker755 reached 363 points",
-        "GitHub: Rising multi-agent orchestration frameworks across Python repos",
-        "Google Trends: 'subagent orchestration python' breakout keyword"
-      ],
-      "developer_pain": "high",
-      "freshness": "fresh",
-      "money_angle": "",
-      "story_angle": "When my main LLM agent ran out of context space handling complex tasks, I wrote an 85-line task delegation engine to spin up subagents on demand.",
-      "suman_angle": "I Built a Subagent Execution Engine in 85 Lines of Python (Stop Hitting Context Limits)",
-      "target_keywords": [
-        "python multi agent framework",
-        "subagent task delegation code",
-        "llm agent orchestration tutorial"
-      ],
-      "competing_articles": "Existing agent posts talk conceptually about multi-agent systems; Suman provides a lightweight, runnable Python script with state-passing logic.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: I built a game where you are an LLM's subagent",
-          "url": "https://github.com/gulivan/worker755",
-          "what_to_cite": "Structuring distinct roles between LLM orchestrators and subagents executing specific micro-tasks."
+          "what_to_cite": "Using native modern browser APIs like CSS.highlights instead of legacy 50-line JS workarounds in AI-generated code."
         }
       ]
     }
@@ -136,10 +136,10 @@
   "success_stories": [
     {
       "source": "show_hn",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "signal": "307 points \u00b7 136 comments",
-      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "signal": "413 points \u00b7 89 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -152,7 +152,7 @@
       "source": "show_hn",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "signal": "634 points \u00b7 188 comments",
+      "signal": "637 points \u00b7 188 comments",
       "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
     },
     {
@@ -173,15 +173,15 @@
       "source": "show_hn",
       "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
       "url": "https://bouncemarket.minhanhday.com/",
-      "signal": "432 points \u00b7 150 comments",
+      "signal": "434 points \u00b7 150 comments",
       "snippet": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma"
     },
     {
       "source": "show_hn",
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "signal": "282 points \u00b7 92 comments",
-      "snippet": ""
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "signal": "350 points \u00b7 174 comments",
+      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
     },
     {
       "source": "show_hn",
@@ -201,7 +201,7 @@
       "source": "show_hn",
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "http://themouseless.dev/vim/",
-      "signal": "313 points \u00b7 124 comments",
+      "signal": "314 points \u00b7 124 comments",
       "snippet": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
     },
     {
@@ -213,6 +213,13 @@
     },
     {
       "source": "show_hn",
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "signal": "291 points \u00b7 96 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
       "title": "Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "signal": "308 points \u00b7 119 comments",
@@ -220,23 +227,16 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-      "url": "https://github.com/hedgerow-dev/coldframe",
-      "signal": "291 points \u00b7 70 comments",
-      "snippet": "I built Coldframe, a honeypot that pretends to be a supermarket refrigeration controller. Inspired by the events on industrial fridge installations in the past weeks, I wanted to see what people would"
+      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+      "signal": "276 points \u00b7 30 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
       "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
-      "signal": "269 points \u00b7 68 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "signal": "276 points \u00b7 30 comments",
+      "signal": "273 points \u00b7 70 comments",
       "snippet": ""
     },
     {
