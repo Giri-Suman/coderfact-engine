@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
-    "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
-    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)"
+    "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
+    "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
+    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS"
   ],
-  "date": "December 08, 2026",
+  "date": "December 09, 2026",
   "title_history": [
-    "DeepSeek V3 Jax: I Built the Architecture in 200 Lines of Code",
-    "Chrome DevTools MCP: Stop Copy-Pasting Debug Errors to Your AI Agent",
-    "Bypass Hardware Subscriptions: How I Built My Own Controller App",
     "Chrome DevTools MCP: How I Auto-Fixed UI Bugs with Python",
     "Subvocal Voice Interface: I Built a Silent Python CLI Agent",
     "Hacker News Dataset Analysis: I Built a 16.5K Site in One Weekend",
@@ -35,100 +32,96 @@
     "Python multi agent framework: I built one in 85 lines with code",
     "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
     "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
-    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)"
+    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)",
+    "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
+    "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
+    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "I replaced Pandoc with Weavon (a 9.3 MB Rust CLI) and cut my automated PDF build times from 45s to 3s",
-      "category": "G",
-      "category_name": "Software Architecture Insight",
-      "virality_score": 91,
-      "analysis": "This addresses a major pain point for developers using document generation pipelines\u2014heavy Haskell/TeX dependencies like Pandoc (195 MB) vs light, fast Rust alternatives. Weavon surged to the top of Show HN this week with 350+ points for offering drop-in Pandoc 3.13 compatibility in 9.3 MB without requiring a TeX installation. Suman can document benchmark performance and real pipeline trade-offs.",
-      "cross_source_signals": [
-        "Hacker News Show HN: Weavon Rust drop-in replacement for Pandoc (350 points, 174 comments)",
-        "GitHub: weavon/weavon repository trending",
-        "Developer Pain: slow PDF rendering pipelines and heavy docker image sizes"
-      ],
-      "developer_pain": "high",
-      "freshness": "breaking",
-      "money_angle": "Reduced CI/CD build minutes and server memory costs by 80%",
-      "story_angle": "My document generation pipeline was bloated with a 200MB Pandoc binary and LaTeX environment, so I benchmarked Weavon to cut PDF compile times by 15x.",
-      "suman_angle": "Why I Switched My PDF Build Pipeline to Weavon and Cut Generation Time from 45s to 3s",
-      "target_keywords": [
-        "weavon rust",
-        "pandoc alternative rust",
-        "fast pdf generation python rust"
-      ],
-      "competing_articles": "Most document generation tutorials force complex LaTeX installs; Suman gives a practical benchmark and setup script for modern Rust-based PDF workflows.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-          "url": "https://github.com/weavon/weavon",
-          "what_to_cite": "9.3 MB Rust binary replacing 195 MB Pandoc while speeding up PDF generation by 15-50x without TeX."
-        }
-      ]
-    },
-    {
-      "topic": "How I trained a 60x smaller audio-to-MIDI model on a single GPU using Dettato",
+      "topic": "Why I Registered a Dead Microsoft Domain Found on a $3 Thrift Store Shirt",
       "category": "A",
       "category_name": "Developer Success Story",
-      "virality_score": 88,
-      "analysis": "Small-footprint ML models are heavily trending in late 2026 as developers reject bloated multi-gigabyte models for localized tasks. Dettato achieved 312 points on HN by outperforming Muscriptor 1.3B while remaining 60x smaller and running comfortably on consumer GPUs. The post delivers actionable code showing how to set up audio transcription without massive VRAM costs.",
+      "virality_score": 93,
+      "analysis": "This taps into the highly viral internet detective/hacker curiosity archetype on Medium that consistently scores high read ratios. Cross-source data shows massive engagement on Hacker News with over 530 points and 100+ comments. Suman can frame this from a developer's perspective: scanning domain security, dead link takeover risks, and DNS probing using Python.",
       "cross_source_signals": [
-        "Hacker News Show HN: dettato audio-to-MIDI model (312 points, 71 comments)",
-        "GitHub/HuggingFace open weights release",
-        "Google Trends: local audio ML models rising"
+        "Hacker News: 533 points \u00b7 106 comments on dead Microsoft URL discovery",
+        "GitHub: DNS takeover scanner scripts trending",
+        "Medium Tech: High demand for real-world cybersecurity/quirky dev stories"
       ],
       "developer_pain": "medium",
       "freshness": "breaking",
-      "money_angle": "Saved $120/month on cloud GPU hosting by fitting inference onto a low-cost single GPU setup",
-      "story_angle": "I wanted fast audio-to-MIDI transcription without paying for high-tier cloud GPUs, so I integrated a model 60x smaller than Muscriptor 1.3B.",
-      "suman_angle": "How I Replaced a 1.3B Parameter Audio Model with a 60x Smaller Local AI (Full Python Code)",
+      "money_angle": "How expired domains attached to major brands expose security risks for under $10",
+      "story_angle": "I spotted an old promotional URL on a $3 thrift store shirt, checked WHOIS on a whim, and realized a Fortune 500 company forgot to renew it.",
+      "suman_angle": "I found a dead Microsoft URL on a $3 thrift shirt \u2014 here\u2019s how I safely registered it and analyzed the traffic",
       "target_keywords": [
-        "dettato audio to midi",
-        "small ml model inference",
-        "local audio ai python"
+        "domain takeover python",
+        "expired domain security",
+        "hacker news domain discovery"
       ],
-      "competing_articles": "Existing posts focus on massive cloud LLMs; this provides concrete code for running ultra-efficient specialized models locally.",
+      "competing_articles": "Most security posts are generic theoretical guides; this uses an absurd real-world trigger with live traffic data.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-          "url": "https://kobi.music/research/dettato",
-          "what_to_cite": "Dettato model outperforming Muscriptor 1.3b while being roughly 60x smaller."
+          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+          "url": "https://defyallchallenges.com/",
+          "what_to_cite": "Referenced finding an old tech promo shirt at a thrift store and discovering the domain was completely unregistered."
         }
       ]
     },
     {
-      "topic": "Injecting Chrome Modern Web Guidance into Cursor to Stop AI Agents from Writing 2019 JavaScript",
-      "category": "B",
-      "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 94,
-      "analysis": "Vibe coding with LLMs and Cursor is the single highest-performing topic cluster on Medium in 2026, but devs constantly complain about models defaulting to outdated 2019 patterns (e.g. polyfills, manual DOM diffing instead of modern CSS/JS APIs). Chrome's new 'modern-web-guidance' project on HN (449 points) provides system prompts to fix this exact issue. Suman can provide the exact prompt rules and diffs that modernize Cursor's code output.",
+      "topic": "Building a Multi-Player Agent Swarm with Ruflo and TypeScript",
+      "category": "C",
+      "category_name": "AI Agents & Multi-Agent Workflows",
+      "virality_score": 91,
+      "analysis": "Agent orchestration is the single highest-performing tech topic on Medium right now, but developers are tired of basic single-prompt scripts. Ruflo (ruvnet/ruflo) is currently exploding on GitHub with over 83k stars as the original agent harness for autonomous multi-player swarms. Suman provides an actionable, 90-line TypeScript architecture demonstrating distributed agent coordination.",
       "cross_source_signals": [
-        "Hacker News Show HN: Get your coding agent off ~2019 JavaScript (449 points, 146 comments)",
-        "GitHub: GoogleChrome/modern-web-guidance",
-        "Medium Search: vibe coding Cursor prompts"
+        "GitHub: ruvnet/ruflo viral at 83,679 stars",
+        "Hacker News: Multi-agent orchestrators dominating front page discussions",
+        "Google Trends: Multi-agent swarm architecture searches up 240%"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "I was tired of Cursor generating 50 lines of outdated JavaScript for features browsers support natively, so I injected Chrome's modern web primitives rules into my system prompt.",
-      "suman_angle": "How I Fixed Cursor's Outdated JS Code by Injecting Modern Web Rules (Before/After Diffs)",
+      "money_angle": "Replacing $400/mo cloud workflow API costs with local multi-agent swarms",
+      "story_angle": "I got tired of single AI agents getting stuck in infinite loops, so I built an autonomous multi-agent swarm harness in TypeScript.",
+      "suman_angle": "How I built an autonomous multi-agent swarm in 90 lines of TypeScript using Ruflo",
       "target_keywords": [
-        "cursor ai prompt engineering",
-        "modern web guidance chrome",
-        "vibe coding javascript 2026"
+        "ruflo agent harness",
+        "multi agent swarm typescript",
+        "autonomous ai agents tutorial"
       ],
-      "competing_articles": "Most Cursor guides just give generic vibe-coding hype; this article gives specific rules and diffs to drastically cleanly up generated frontend code.",
+      "competing_articles": "Existing agent articles focus on Python/LangGraph; this covers high-performance TypeScript agent swarms with state synchronization.",
+      "real_story_evidence": []
+    },
+    {
+      "topic": "Replacing a $150/mo Subscription Embroidery App with a 100-Line Canvas Tool",
+      "category": "E",
+      "category_name": "Money / Income Story",
+      "virality_score": 89,
+      "analysis": "Hardware SaaS subscriptions are infuriating modern makers and developers. Anchored in a viral Show HN project (743 points, 260 comments) where a developer bypassed a hardware lock-in app, Suman explains how to analyze custom vector/file formats in JS/Python to reclaim physical hardware control.",
+      "cross_source_signals": [
+        "Hacker News: 743 points \u00b7 260 comments on reverse engineering embroidery hardware apps",
+        "Reddit r/selfhosted: Daily complaints about SaaS subscription locks on hardware",
+        "GitHub: Open source hardware controllers trending"
+      ],
+      "developer_pain": "high",
+      "freshness": "breaking",
+      "money_angle": "Saved $150+/year in recurring subscription fees by replacing proprietary software with custom code",
+      "story_angle": "My embroidery machine demanded a monthly software subscription just to output machine code, so I built my own open-source app instead.",
+      "suman_angle": "My machine required a monthly subscription to export files \u2014 so I wrote my own open-source app in a weekend",
+      "target_keywords": [
+        "hardware subscription bypass",
+        "open source file converter JS",
+        "diy hardware app"
+      ],
+      "competing_articles": "Most posts complain about SaaS; this post shows explicit code for parsing binary/vector formats and building a free alternative.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance",
-          "what_to_cite": "Using native modern browser APIs like CSS.highlights instead of legacy 50-line JS workarounds in AI-generated code."
+          "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+          "url": "https://github.com/simpsoka/zigzag",
+          "what_to_cite": "Cite how proprietary hardware locked essential export features behind monthly subscriptions, prompting an open-source web app alternative."
         }
       ]
     }
@@ -138,7 +131,7 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "413 points \u00b7 89 comments",
+      "signal": "533 points \u00b7 106 comments",
       "snippet": ""
     },
     {
@@ -152,7 +145,7 @@
       "source": "show_hn",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "signal": "637 points \u00b7 188 comments",
+      "signal": "638 points \u00b7 188 comments",
       "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
     },
     {
@@ -178,17 +171,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "signal": "350 points \u00b7 174 comments",
-      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: I built a game where you are an LLM's subagent",
       "url": "https://github.com/gulivan/worker755",
       "signal": "363 points \u00b7 90 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "signal": "351 points \u00b7 174 comments",
+      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
     },
     {
       "source": "show_hn",
@@ -201,7 +194,7 @@
       "source": "show_hn",
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "http://themouseless.dev/vim/",
-      "signal": "314 points \u00b7 124 comments",
+      "signal": "315 points \u00b7 124 comments",
       "snippet": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
     },
     {
@@ -213,17 +206,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "signal": "291 points \u00b7 96 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "signal": "308 points \u00b7 119 comments",
       "snippet": "Hey HN, I\u2019m Eric and I want to share an OSS project that I\u2019ve been building in my free time. Yogurt is a free, MIT licensed desktop app that uses on-device AI models to transcribe, summarize, and chat"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "signal": "292 points \u00b7 96 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -262,16 +255,16 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: ExitPath \u2013 Open-source ways out of Slack, Notion and Microsoft 365",
-      "url": "https://exitpath-ruddy.vercel.app/",
-      "signal": "253 points \u00b7 94 comments",
-      "snippet": ""
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "signal": "186 points \u00b7 32 comments",
+      "snippet": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
     },
     {
       "source": "show_hn",
-      "title": "Show HN: I recreated Papers Please but you're deciding which YC startups to fund",
-      "url": "https://termsheetplease.com/",
-      "signal": "250 points \u00b7 98 comments",
+      "title": "Show HN: ExitPath \u2013 Open-source ways out of Slack, Notion and Microsoft 365",
+      "url": "https://exitpath-ruddy.vercel.app/",
+      "signal": "253 points \u00b7 94 comments",
       "snippet": ""
     }
   ]
