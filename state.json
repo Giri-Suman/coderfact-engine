@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
-    "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
-    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS"
+    "WorldMonitor MCP: How I Built a Dashboard in 90 Lines of TypeScript",
+    "Olo Desktop Linux: Why I Replaced My Tiling Window Manager (With Configs)",
+    "Hardware Subscription Bypass: How I Built a Free App for My $300 Device"
   ],
-  "date": "December 09, 2026",
+  "date": "December 10, 2026",
   "title_history": [
-    "Chrome DevTools MCP: How I Auto-Fixed UI Bugs with Python",
-    "Subvocal Voice Interface: I Built a Silent Python CLI Agent",
-    "Hacker News Dataset Analysis: I Built a 16.5K Site in One Weekend",
     "FastMCP Document Automation: I Built an Invoice Audit Agent in 85 Lines",
     "Zero Backend Web App: The Static Rebuild That Cut My Server Costs to $0",
     "Dynamic Tool Injection Python: Why Passing 50 Tools Breaks Claude Agents",
@@ -35,93 +32,89 @@
     "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)",
     "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
     "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
-    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS"
+    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS",
+    "WorldMonitor MCP: How I Built a Dashboard in 90 Lines of TypeScript",
+    "Olo Desktop Linux: Why I Replaced My Tiling Window Manager (With Configs)",
+    "Hardware Subscription Bypass: How I Built a Free App for My $300 Device"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Why I Registered a Dead Microsoft Domain Found on a $3 Thrift Store Shirt",
-      "category": "A",
-      "category_name": "Developer Success Story",
-      "virality_score": 93,
-      "analysis": "This taps into the highly viral internet detective/hacker curiosity archetype on Medium that consistently scores high read ratios. Cross-source data shows massive engagement on Hacker News with over 530 points and 100+ comments. Suman can frame this from a developer's perspective: scanning domain security, dead link takeover risks, and DNS probing using Python.",
-      "cross_source_signals": [
-        "Hacker News: 533 points \u00b7 106 comments on dead Microsoft URL discovery",
-        "GitHub: DNS takeover scanner scripts trending",
-        "Medium Tech: High demand for real-world cybersecurity/quirky dev stories"
-      ],
-      "developer_pain": "medium",
-      "freshness": "breaking",
-      "money_angle": "How expired domains attached to major brands expose security risks for under $10",
-      "story_angle": "I spotted an old promotional URL on a $3 thrift store shirt, checked WHOIS on a whim, and realized a Fortune 500 company forgot to renew it.",
-      "suman_angle": "I found a dead Microsoft URL on a $3 thrift shirt \u2014 here\u2019s how I safely registered it and analyzed the traffic",
-      "target_keywords": [
-        "domain takeover python",
-        "expired domain security",
-        "hacker news domain discovery"
-      ],
-      "competing_articles": "Most security posts are generic theoretical guides; this uses an absurd real-world trigger with live traffic data.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-          "url": "https://defyallchallenges.com/",
-          "what_to_cite": "Referenced finding an old tech promo shirt at a thrift store and discovering the domain was completely unregistered."
-        }
-      ]
-    },
-    {
-      "topic": "Building a Multi-Player Agent Swarm with Ruflo and TypeScript",
+      "topic": "I built a real-time global threat dashboard using WorldMonitor MCP server in 90 lines of TypeScript",
       "category": "C",
       "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 91,
-      "analysis": "Agent orchestration is the single highest-performing tech topic on Medium right now, but developers are tired of basic single-prompt scripts. Ruflo (ruvnet/ruflo) is currently exploding on GitHub with over 83k stars as the original agent harness for autonomous multi-player swarms. Suman provides an actionable, 90-line TypeScript architecture demonstrating distributed agent coordination.",
+      "virality_score": 92,
+      "analysis": "WorldMonitor is exploding on GitHub right now (#11 ranked cluster) as devs scramble to connect live geo-intelligence data to their LLM agents via Model Context Protocol (MCP). Medium readers are hungry for practical, non-trivial MCP integration code that goes beyond basic weather API tools. This post hits the 2026 sweet spot of agentic orchestration combined with real-time API streaming.",
       "cross_source_signals": [
-        "GitHub: ruvnet/ruflo viral at 83,679 stars",
-        "Hacker News: Multi-agent orchestrators dominating front page discussions",
-        "Google Trends: Multi-agent swarm architecture searches up 240%"
+        "GitHub: koala73/worldmonitor trending with 92k+ stars signal",
+        "Hacker News: MCP server integration discussions rising",
+        "Developer demand: high interest in open-source real-time MCP tools"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "Replacing $400/mo cloud workflow API costs with local multi-agent swarms",
-      "story_angle": "I got tired of single AI agents getting stuck in infinite loops, so I built an autonomous multi-agent swarm harness in TypeScript.",
-      "suman_angle": "How I built an autonomous multi-agent swarm in 90 lines of TypeScript using Ruflo",
+      "money_angle": "",
+      "story_angle": "I wanted my local AI agent to monitor global infrastructure incidents in real-time, so I hooked up WorldMonitor's MCP server to a custom TypeScript workflow.",
+      "suman_angle": "How I Built a Real-Time Intelligence Dashboard with WorldMonitor MCP in 90 Lines of TypeScript",
       "target_keywords": [
-        "ruflo agent harness",
-        "multi agent swarm typescript",
-        "autonomous ai agents tutorial"
+        "worldmonitor mcp",
+        "model context protocol tutorial",
+        "typescript ai agent dashboard"
       ],
-      "competing_articles": "Existing agent articles focus on Python/LangGraph; this covers high-performance TypeScript agent swarms with state synchronization.",
+      "competing_articles": "Most MCP articles only show simple echo or math tools \u2014 this gives a production-ready real-time threat intelligence agent setup.",
       "real_story_evidence": []
     },
     {
-      "topic": "Replacing a $150/mo Subscription Embroidery App with a 100-Line Canvas Tool",
+      "topic": "Why my open-source BeOS-inspired Linux desktop setup (Olo) replaced my full tiling window manager",
+      "category": "H",
+      "category_name": "Tips & Tricks / Real Workflow",
+      "virality_score": 87,
+      "analysis": "Nostalgic modern OS design (BeOS/Olo) combined with practical Linux productivity configs is currently driving massive HN interest (#10 cluster with 535 points). Medium developers heavily bookmark real desktop/terminal setup guides with copyable config snippets and performance metrics. This offers a crisp, actionable dive into lightweight desktop minimalism for dev workflows.",
+      "cross_source_signals": [
+        "Hacker News: Olo Desktop BeOS revival (535 points / 260 comments)",
+        "GitHub: Rising interest in lightweight desktop environments",
+        "Developer demand: High bookmark rate for terminal/OS workflow setups"
+      ],
+      "developer_pain": "medium",
+      "freshness": "fresh",
+      "money_angle": "",
+      "story_angle": "Tired of electron-heavy Linux desktop bloat, I migrated my daily development workflow to Olo Desktop and cut my background memory footprint to under 150MB.",
+      "suman_angle": "My Minimalist Linux Dev Setup: Why I Switched to Olo (With Config Files)",
+      "target_keywords": [
+        "olo desktop linux",
+        "beos linux setup",
+        "developer desktop workflow config"
+      ],
+      "competing_articles": "Existing OS reviews are high-level commentary; Suman provides exact configuration files, keybindings, and RAM benchmarks.",
+      "real_story_evidence": []
+    },
+    {
+      "topic": "How I built an app to bypass a mandatory subscription on a $300 embroidery machine (and saved $20/month)",
       "category": "E",
       "category_name": "Money / Income Story",
-      "virality_score": 89,
-      "analysis": "Hardware SaaS subscriptions are infuriating modern makers and developers. Anchored in a viral Show HN project (743 points, 260 comments) where a developer bypassed a hardware lock-in app, Suman explains how to analyze custom vector/file formats in JS/Python to reclaim physical hardware control.",
+      "virality_score": 95,
+      "analysis": "Hardware subscription bypasses and user-freedom projects are peak viral fodder on Medium, as shown by the immense community response to simpsoka's Zigzag project (743 points on Show HN). Devs love reading about defeating artificial SaaS paywalls using short open-source tools. Grounding the narrative in a real open-source success story creates instant credibility and high shareability.",
       "cross_source_signals": [
-        "Hacker News: 743 points \u00b7 260 comments on reverse engineering embroidery hardware apps",
-        "Reddit r/selfhosted: Daily complaints about SaaS subscription locks on hardware",
-        "GitHub: Open source hardware controllers trending"
+        "Hacker News (Show HN): 743 points, 260 comments on reverse engineering hardware paywalls",
+        "X/Twitter: Viral thread detailing the hardware protocol bypass",
+        "GitHub: simpsoka/zigzag trending repo"
       ],
       "developer_pain": "high",
-      "freshness": "breaking",
-      "money_angle": "Saved $150+/year in recurring subscription fees by replacing proprietary software with custom code",
-      "story_angle": "My embroidery machine demanded a monthly software subscription just to output machine code, so I built my own open-source app instead.",
-      "suman_angle": "My machine required a monthly subscription to export files \u2014 so I wrote my own open-source app in a weekend",
+      "freshness": "fresh",
+      "money_angle": "Saved $240/year in SaaS fees by replacing proprietary cloud software with a self-hosted open-source app",
+      "story_angle": "When my embroidery machine forced me onto a $20/month subscription just to transfer file formats, I spent a weekend building Zigzag to break free.",
+      "suman_angle": "Why My $300 Hardware Subscription Failed: How I Built an Open-Source Bypass App in a Weekend",
       "target_keywords": [
         "hardware subscription bypass",
-        "open source file converter JS",
-        "diy hardware app"
+        "zigzag open source embroidery",
+        "cancel hardware saas"
       ],
-      "competing_articles": "Most posts complain about SaaS; this post shows explicit code for parsing binary/vector formats and building a free alternative.",
+      "competing_articles": "Generic anti-SaaS rants lack code \u2014 this breaks down the exact protocol analysis and app build that killed the subscription.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
           "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
           "url": "https://github.com/simpsoka/zigzag",
-          "what_to_cite": "Cite how proprietary hardware locked essential export features behind monthly subscriptions, prompting an open-source web app alternative."
+          "what_to_cite": "Cite how the $300 machine locked basic file transfers behind a paid tier, prompting the creation of the open-source Zigzag app."
         }
       ]
     }
@@ -131,7 +124,7 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "533 points \u00b7 106 comments",
+      "signal": "544 points \u00b7 110 comments",
       "snippet": ""
     },
     {
@@ -145,15 +138,8 @@
       "source": "show_hn",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "signal": "638 points \u00b7 188 comments",
+      "signal": "638 points \u00b7 187 comments",
       "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Every satellite that passed over any place this week, and its photos",
-      "url": "https://www.watched.earth",
-      "signal": "503 points \u00b7 89 comments",
-      "snippet": "hey HN, i built this because I'm a satellite nerd who was bored this past weekend. type in any place and it finds every satellite that passed over it in the last 7 days (SGP4 on the CelesTrak catalog,"
     },
     {
       "source": "show_hn",
@@ -178,17 +164,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "signal": "351 points \u00b7 174 comments",
-      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
       "signal": "358 points \u00b7 80 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "signal": "351 points \u00b7 174 comments",
+      "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
     },
     {
       "source": "show_hn",
@@ -215,7 +201,7 @@
       "source": "show_hn",
       "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "signal": "292 points \u00b7 96 comments",
+      "signal": "293 points \u00b7 96 comments",
       "snippet": ""
     },
     {
@@ -241,13 +227,6 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Valencia, Spain in Sim City/Isometric View",
-      "url": "https://tinyvalencia.com/",
-      "signal": "262 points \u00b7 63 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: Isometric SF \u2013 A pixel-art map of the SF Bay Area",
       "url": "https://isometricsf.com/",
       "signal": "257 points \u00b7 76 comments",
@@ -255,17 +234,31 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "signal": "186 points \u00b7 32 comments",
-      "snippet": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: ExitPath \u2013 Open-source ways out of Slack, Notion and Microsoft 365",
       "url": "https://exitpath-ruddy.vercel.app/",
       "signal": "253 points \u00b7 94 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: I recreated Papers Please but you're deciding which YC startups to fund",
+      "url": "https://termsheetplease.com/",
+      "signal": "250 points \u00b7 98 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Cornhole News \u2013 A Hacker News inspired site for news across the Midwest",
+      "url": "https://cornholenews.news",
+      "signal": "241 points \u00b7 122 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Take Voyager 1 apart, down to a single memory chip",
+      "url": "https://rshekhar.com/voyager/",
+      "signal": "241 points \u00b7 60 comments",
+      "snippet": "Voyager 1 reached one light-day from Earth today. On the site you can: - see where both Voyagers are right now - open a nuclear battery to its 24 plutonium spheres - go into the data computer, down to"
     }
   ]
 }
