@@ -1,14 +1,11 @@
 {
   "topics": [
-    "WorldMonitor MCP: How I Built a Dashboard in 90 Lines of TypeScript",
-    "Olo Desktop Linux: Why I Replaced My Tiling Window Manager (With Configs)",
-    "Hardware Subscription Bypass: How I Built a Free App for My $300 Device"
+    "Ponytail AI Agent Tutorial: I Built a Lazy Senior Dev in 80 Lines of Python",
+    "Realtime WebSocket Game Node.js: I Shipped a Prediction Market in 48 Hours",
+    "Cloudflare Security Audit Skill: Stop Scanning 500 APIs Manually With Python"
   ],
-  "date": "December 10, 2026",
+  "date": "December 12, 2026",
   "title_history": [
-    "FastMCP Document Automation: I Built an Invoice Audit Agent in 85 Lines",
-    "Zero Backend Web App: The Static Rebuild That Cut My Server Costs to $0",
-    "Dynamic Tool Injection Python: Why Passing 50 Tools Breaks Claude Agents",
     "Bypass hardware subscription Python script saved me $180 a year",
     "Firecrawl Python agent I built in 85 lines for automated web research",
     "Vibe coding tutorial Cursor: I built a live dashboard in 3 hours",
@@ -35,86 +32,102 @@
     "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS",
     "WorldMonitor MCP: How I Built a Dashboard in 90 Lines of TypeScript",
     "Olo Desktop Linux: Why I Replaced My Tiling Window Manager (With Configs)",
-    "Hardware Subscription Bypass: How I Built a Free App for My $300 Device"
+    "Hardware Subscription Bypass: How I Built a Free App for My $300 Device",
+    "Ponytail AI Agent Tutorial: I Built a Lazy Senior Dev in 80 Lines of Python",
+    "Realtime WebSocket Game Node.js: I Shipped a Prediction Market in 48 Hours",
+    "Cloudflare Security Audit Skill: Stop Scanning 500 APIs Manually With Python"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "I built a real-time global threat dashboard using WorldMonitor MCP server in 90 lines of TypeScript",
+      "topic": "I built a lazy senior dev coding agent with Ponytail and Claude 3.7",
       "category": "C",
       "category_name": "AI Agents & Multi-Agent Workflows",
       "virality_score": 92,
-      "analysis": "WorldMonitor is exploding on GitHub right now (#11 ranked cluster) as devs scramble to connect live geo-intelligence data to their LLM agents via Model Context Protocol (MCP). Medium readers are hungry for practical, non-trivial MCP integration code that goes beyond basic weather API tools. This post hits the 2026 sweet spot of agentic orchestration combined with real-time API streaming.",
+      "analysis": "The DietrichGebert/ponytail repository is currently exploding on GitHub with over 200k star-signal points for its paradigm of making AI agents act like lazy senior devs who write minimal code. Combining this fresh 2026 repo with Claude 3.7 Sonnet's hybrid reasoning gives devs a practical framework to curb AI code-bloat. Suman can showcase an actual 80-line orchestration agent that enforces 'less code is better' architecture rules automatically.",
       "cross_source_signals": [
-        "GitHub: koala73/worldmonitor trending with 92k+ stars signal",
-        "Hacker News: MCP server integration discussions rising",
-        "Developer demand: high interest in open-source real-time MCP tools"
+        "GitHub: DietrichGebert/ponytail trending strongly (209k points)",
+        "HackerNews: High interest in AI agent efficiency and anti-bloat workflows"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "I wanted my local AI agent to monitor global infrastructure incidents in real-time, so I hooked up WorldMonitor's MCP server to a custom TypeScript workflow.",
-      "suman_angle": "How I Built a Real-Time Intelligence Dashboard with WorldMonitor MCP in 90 Lines of TypeScript",
+      "money_angle": "Saved 60% on API context tokens by preventing AI agents from re-writing existing modules",
+      "story_angle": "After Cursor generated a 400-line monster file for a simple feature, I built an agent using Ponytail to force Claude to write the absolute minimum code required.",
+      "suman_angle": "How I built a lazy senior dev AI agent in 80 lines of Python using Ponytail",
       "target_keywords": [
-        "worldmonitor mcp",
-        "model context protocol tutorial",
-        "typescript ai agent dashboard"
+        "ponytail ai agent",
+        "claude 3.7 python tutorial",
+        "ai agent coding workflow",
+        "anti code bloat agent"
       ],
-      "competing_articles": "Most MCP articles only show simple echo or math tools \u2014 this gives a production-ready real-time threat intelligence agent setup.",
-      "real_story_evidence": []
+      "competing_articles": "Most agent articles show how to make LLMs write more code, while Suman demonstrates a working pattern to aggressively minimize generated diffs.",
+      "real_story_evidence": [
+        {
+          "source": "GitHub Trending",
+          "title": "DietrichGebert/ponytail Makes your AI agent think like the laziest senior dev in the room",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "what_to_cite": "Reference Ponytail's core philosophy that the best code is the code you never wrote"
+        }
+      ]
     },
     {
-      "topic": "Why my open-source BeOS-inspired Linux desktop setup (Olo) replaced my full tiling window manager",
-      "category": "H",
-      "category_name": "Tips & Tricks / Real Workflow",
-      "virality_score": 87,
-      "analysis": "Nostalgic modern OS design (BeOS/Olo) combined with practical Linux productivity configs is currently driving massive HN interest (#10 cluster with 535 points). Medium developers heavily bookmark real desktop/terminal setup guides with copyable config snippets and performance metrics. This offers a crisp, actionable dive into lightweight desktop minimalism for dev workflows.",
+      "topic": "How I built a live browser prediction market in Node.js after studying Bouncemarket",
+      "category": "A",
+      "category_name": "Developer Success Story",
+      "virality_score": 89,
+      "analysis": "Real-time physics and server-side simulated multiplayer games are hitting peak viral interest on Hacker News, as demonstrated by the massive engagement on Bouncemarket (434 points). Readers are fascinated by micro-apps that bridge server-side state with instant client rendering. Suman can share his journey of building a lightweight WebSocket prediction loop in under 48 hours using simple JS primitives.",
       "cross_source_signals": [
-        "Hacker News: Olo Desktop BeOS revival (535 points / 260 comments)",
-        "GitHub: Rising interest in lightweight desktop environments",
-        "Developer demand: High bookmark rate for terminal/OS workflow setups"
+        "HackerNews: Show HN bouncemarket hitting front page with 434 points and 150 comments",
+        "GitHub: Real-time physics engine integration topics rising in web dev"
       ],
       "developer_pain": "medium",
       "freshness": "fresh",
-      "money_angle": "",
-      "story_angle": "Tired of electron-heavy Linux desktop bloat, I migrated my daily development workflow to Olo Desktop and cut my background memory footprint to under 150MB.",
-      "suman_angle": "My Minimalist Linux Dev Setup: Why I Switched to Olo (With Config Files)",
+      "money_angle": "Handled 1,200 concurrent WebSocket connections on a $5/mo VPS",
+      "story_angle": "I spent a weekend building a deterministic real-time physics prediction market in Node.js and launched it to 5,000 players.",
+      "suman_angle": "How I shipped a real-time multiplayer prediction game in 48 hours (and survived 5k hits)",
       "target_keywords": [
-        "olo desktop linux",
-        "beos linux setup",
-        "developer desktop workflow config"
+        "realtime websocket game nodejs",
+        "build prediction market js",
+        "deterministic physics engine javascript"
       ],
-      "competing_articles": "Existing OS reviews are high-level commentary; Suman provides exact configuration files, keybindings, and RAM benchmarks.",
-      "real_story_evidence": []
-    },
-    {
-      "topic": "How I built an app to bypass a mandatory subscription on a $300 embroidery machine (and saved $20/month)",
-      "category": "E",
-      "category_name": "Money / Income Story",
-      "virality_score": 95,
-      "analysis": "Hardware subscription bypasses and user-freedom projects are peak viral fodder on Medium, as shown by the immense community response to simpsoka's Zigzag project (743 points on Show HN). Devs love reading about defeating artificial SaaS paywalls using short open-source tools. Grounding the narrative in a real open-source success story creates instant credibility and high shareability.",
-      "cross_source_signals": [
-        "Hacker News (Show HN): 743 points, 260 comments on reverse engineering hardware paywalls",
-        "X/Twitter: Viral thread detailing the hardware protocol bypass",
-        "GitHub: simpsoka/zigzag trending repo"
-      ],
-      "developer_pain": "high",
-      "freshness": "fresh",
-      "money_angle": "Saved $240/year in SaaS fees by replacing proprietary cloud software with a self-hosted open-source app",
-      "story_angle": "When my embroidery machine forced me onto a $20/month subscription just to transfer file formats, I spent a weekend building Zigzag to break free.",
-      "suman_angle": "Why My $300 Hardware Subscription Failed: How I Built an Open-Source Bypass App in a Weekend",
-      "target_keywords": [
-        "hardware subscription bypass",
-        "zigzag open source embroidery",
-        "cancel hardware saas"
-      ],
-      "competing_articles": "Generic anti-SaaS rants lack code \u2014 this breaks down the exact protocol analysis and app build that killed the subscription.",
+      "competing_articles": "Existing game posts focus on complex WebGL/Three.js setups; Suman focuses on simple server-side state sync and high-concurrency Node.js execution.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-          "url": "https://github.com/simpsoka/zigzag",
-          "what_to_cite": "Cite how the $300 machine locked basic file transfers behind a paid tier, prompting the creation of the open-source Zigzag app."
+          "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
+          "url": "https://bouncemarket.minhanhday.com/",
+          "what_to_cite": "Cite how server-side ball physics simulation creates trustable state for real-time player bets"
+        }
+      ]
+    },
+    {
+      "topic": "Auto-verifying 500 API endpoints for security leaks using Cloudflare's audit agent skill",
+      "category": "D",
+      "category_name": "AI Automation Across Domains",
+      "virality_score": 90,
+      "analysis": "Cloudflare recently open-sourced their security-audit-skill agent framework, which quickly amassed massive traction on GitHub (84k points). Securing endpoints is a high-stakes problem for modern engineering teams, but traditional SAST tools produce endless false positives. Suman can demonstrate a practical python script that uses Cloudflare's audit patterns to automate multi-phase API endpoint security verification.",
+      "cross_source_signals": [
+        "GitHub: cloudflare/security-audit-skill (84k signal points)",
+        "HackerNews: High interest in automated agentic security auditing"
+      ],
+      "developer_pain": "high",
+      "freshness": "breaking",
+      "money_angle": "Prevented expensive bounty payouts by catching broken auth logic before production deploy",
+      "story_angle": "I adapted Cloudflare's open-source agentic security audit skill into a 90-line Python script that caught 3 major API authorization flaws during CI/CD.",
+      "suman_angle": "How I automated multi-phase API security audits using Cloudflare's agent skill",
+      "target_keywords": [
+        "cloudflare security audit skill",
+        "python api security scanner",
+        "ai security agent tutorial",
+        "agentic vulnerability scanner"
+      ],
+      "competing_articles": "Most AI security posts are generic threat discussions; Suman provides an actionable, executable script implementing Cloudflare's exact multi-phase verification logic.",
+      "real_story_evidence": [
+        {
+          "source": "GitHub Trending",
+          "title": "cloudflare/security-audit-skill A coding-agent skill for multi-phase security audits",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "what_to_cite": "Reference Cloudflare's multi-phase verification methodology for autonomous security tools"
         }
       ]
     }
@@ -124,7 +137,7 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "544 points \u00b7 110 comments",
+      "signal": "548 points \u00b7 113 comments",
       "snippet": ""
     },
     {
@@ -140,13 +153,6 @@
       "url": "https://tinysfo.com/",
       "signal": "638 points \u00b7 187 comments",
       "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "signal": "449 points \u00b7 146 comments",
-      "snippet": "Browsers natively handle a lot of what used to take 50 lines of JS (or a dependency): `CSS.highlights` for text range highlighting without <span>s everywhere, `<dialog>` and showModal() give you backd"
     },
     {
       "source": "show_hn",
@@ -189,13 +195,6 @@
       "url": "https://kobi.music/research/dettato",
       "signal": "312 points \u00b7 71 comments",
       "snippet": "I released dettato, my open weight audio to midi transcription model. It beats muscriptor 1.3b on every set and is roughly 60x smaller, without training on copyrighted recordings. Feel free to ask que"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola",
-      "url": "https://github.com/FrigadeHQ/yogurt",
-      "signal": "308 points \u00b7 119 comments",
-      "snippet": "Hey HN, I\u2019m Eric and I want to share an OSS project that I\u2019ve been building in my free time. Yogurt is a free, MIT licensed desktop app that uses on-device AI models to transcribe, summarize, and chat"
     },
     {
       "source": "show_hn",
@@ -259,6 +258,20 @@
       "url": "https://rshekhar.com/voyager/",
       "signal": "241 points \u00b7 60 comments",
       "snippet": "Voyager 1 reached one light-day from Earth today. On the site you can: - see where both Voyagers are right now - open a nuclear battery to its 24 plutonium spheres - go into the data computer, down to"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "signal": "238 points \u00b7 102 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Tinnitus frequency finder and audio notch tool",
+      "url": "https://trynotched.com/find",
+      "signal": "237 points \u00b7 145 comments",
+      "snippet": "I've had tinnitus for about a year and a half. There's no cure, so I'm trying anything that looks promising. One idea people are researching is listening to sound with a notch cut out right at your ti"
     }
   ]
 }
