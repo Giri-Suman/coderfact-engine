@@ -1,156 +1,150 @@
 # AI Agent in Python: Stop overcomplicating the loop
 
-_You don't need a heavy framework to build an agent that actually runs code and fixes itself._
+_You don't need a heavy framework to build an agent—just Python, an LLM call, and a while-loop._
 
 ## Scroll-stopping hooks
 
-**Hook 1.** I spent three hours debugging LangChain abstractions last night before trashing the whole repo and writing a 40-line while-loop instead.
+**Hook 1.** Most devs download LangChain, spend 3 hours fighting abstractions, and give up on building an AI agent.
 
-**Hook 2.** Most tutorials make AI agents sound like rocket science, but an agent is literally just an LLM outputting a tool call inside a while loop.
+**Hook 2.** An AI agent is literally just a while-loop that knows how to parse JSON and run a Python function.
 
-**Hook 3.** If your agent needs 12 wrapper classes just to search Google and parse a string, you're not building software—you're building bloat.
+**Hook 3.** I stayed up till 2 AM debugging an agent framework only to realize the core logic fits in 40 lines of raw Python.
 
-**Hook 4.** Wasted my entire evening yesterday fighting agent framework docs until I realized the native OpenAI client does 90% of the heavy lifting.
+**Hook 4.** Before you install an agent SDK, build one with vanilla Python and the OpenAI client once. It will save you weeks.
 
-**Hook 5.** Stop installing massive agent libraries until you've written the raw while-loop version by hand at least once.
+**Hook 5.** Your first AI agent shouldn't need 12 dependencies and a vector database.
 
 ## 7 tips that actually move the needle
 
-### Tip 1. Use pydantic to define your tool arguments instead of messy JSON schemas.
-_Why it matters:_ It handles the schema generation, type validation, and error serialization in one shot.
-
-```
-class SearchQuery(BaseModel):
-    query: str = Field(description='Search terms')
-    max_results: int = 3
-```
-
-### Tip 2. Bind native tool schemas directly with client.chat.completions.create using tools parameter.
-_Why it matters:_ Modern LLMs are explicitly trained on tool-calling tokens, so manual prompt parsing is dead.
-
-```
-tools = [{'type': 'function', 'function': {'name': 'calc', 'parameters': Schema.model_json_schema()}}]
-```
-
-### Tip 3. Enforce a hard max_iterations counter in your while loop.
-_Why it matters:_ Without a circuit breaker, a hallucinating model will burn your entire API balance on a recursive mistake.
-
-```
-for _ in range(MAX_STEPS):
-    if response.choices[0].finish_reason != 'tool_calls': break
-```
-
-### Tip 4. Route tool execution using a plain Python dict dispatch table.
-_Why it matters:_ Avoids fragile eval() calls or massive, hard-to-maintain if-elif chains.
-
-```
-TOOL_MAP = {'fetch_weather': fetch_weather, 'run_sql': run_sql}
-result = TOOL_MAP[fn_name](**fn_args)
-```
-
-### Tip 5. Append tool results right back into the message history with role: 'tool'.
-_Why it matters:_ The model needs to see the tool call ID match its own request to resolve the output context.
-
-```
-history.append({'role': 'tool', 'tool_call_id': call.id, 'content': str(output)})
-```
-
-### Tip 6. Run python -m pip install litellm if you want multi-provider support without rewrites.
-_Why it matters:_ It gives you the exact same OpenAI tool-calling syntax across Anthropic, Ollama, and Bedrock.
+### Tip 1. Use pydantic to define your tool arguments strictly
+_Why it matters:_ It forces the model to emit predictable schemas instead of messy unparseable text.
 
 ```python
-from litellm import completion
-res = completion(model='claude-3-5-sonnet', messages=history, tools=tools)
+from pydantic import BaseModel
+class SearchQuery(BaseModel):
+    query: str
 ```
 
-### Tip 7. Feed execution tracebacks straight back to the LLM when your Python tools fail.
-_Why it matters:_ Models are surprisingly good at self-correcting their bad inputs if you hand them the raw exception.
+### Tip 2. Map function names directly using a plain dictionary dispatcher
+_Why it matters:_ Avoids fragile eval() calls and keeps tool routing dead simple.
 
 ```
-except Exception as err:
-    history.append({'role': 'tool', 'tool_call_id': call.id, 'content': f'Error: {err}'})
+TOOL_MAP = {'search': run_search, 'calc': run_calc}
+result = TOOL_MAP[tool_call.function.name](**kwargs)
+```
+
+### Tip 3. Append the tool output back to the messages array as role 'tool'
+_Why it matters:_ The LLM won't know the result of its own action unless it's fed back in the next prompt turn.
+
+```
+messages.append({'role': 'tool', 'tool_call_id': tc.id, 'content': str(out)})
+```
+
+### Tip 4. Set max_turns hardcoded in your loop
+_Why it matters:_ Prevents infinite reasoning loops that drain your API balance in 90 seconds.
+
+```
+for _ in range(5):
+    # agent step
+    if not response.choices[0].message.tool_calls: break
+```
+
+### Tip 5. Keep python-dotenv around for local runs
+_Why it matters:_ Saves you from accidentally committing API keys at 1 AM when you're tired.
+
+```python
+from dotenv import load_dotenv
+load_dotenv()
+```
+
+### Tip 6. Use openai.types.chat.ChatCompletionMessageToolCall for typing
+_Why it matters:_ Gives you autocompletion in VS Code so you aren't guessing dictionary shapes in the dark.
+
+```
+for tc in message.tool_calls:
+    args = json.loads(tc.function.arguments)
+```
+
+### Tip 7. Print every raw tool call with rich.print
+_Why it matters:_ You need to see the exact payload the LLM generated to fix tool halluncinations.
+
+```python
+from rich import print
+print('[yellow]Tool Call:[/yellow]', tc.function.name, args)
 ```
 
 ## Step-by-step procedure
 
 ### 1. Install the official OpenAI package
-Keep dependencies dead simple. Just install the base client—no external agent libraries required.
+Keep dependencies minimal so you can see how the primitives actually work.
 
 ```python
-pip install openai pydantic
+pip install openai python-dotenv
 ```
 
-### 2. Define a standalone Python function
-Write the actual logic you want your model to execute, like reading a file or hitting an API.
+### 2. Define a plain Python function as your tool
+Write the function and a basic JSON schema describing what it accepts and returns.
 
 ```python
-def get_site_status(url: str) -> str:
-    import urllib.request
-    return str(urllib.request.urlopen(url).getcode())
+def get_weather(city: str) -> str:
+    return f'28C, humid in {city}'
 ```
 
-### 3. Declare the function schema for the model
-Tell the LLM what your function is called, what it does, and the parameters it accepts.
+### 3. Declare the tool schema for the API
+The LLM needs to know the function exists, its parameters, and what it does.
 
 ```
-tools = [{'type': 'function', 'function': {'name': 'get_site_status', 'description': 'Check HTTP status', 'parameters': {'type': 'object', 'properties': {'url': {'type': 'string'}}, 'required': ['url']}}}]
+tools = [{'type': 'function', 'function': {'name': 'get_weather', 'description': 'Get weather', 'parameters': {'type': 'object', 'properties': {'city': {'type': 'string'}}, 'required': ['city']}}}]
 ```
 
-### 4. Build the core execution loop
-Send the prompt, inspect the response, run the requested tool, and feed the answer back.
+### 4. Write the execution loop
+Send messages to the model, inspect tool_calls, run your Python function, and append the answer back.
 
 ```
-messages = [{'role': 'user', 'content': 'Is coderfact.com up?'}]
-while True:
-    res = client.chat.completions.create(model='gpt-4o-mini', messages=messages, tools=tools)
-    msg = res.choices[0].message
-    messages.append(msg)
-    if not msg.tool_calls: break
-    for call in msg.tool_calls:
-        out = get_site_status(**json.loads(call.function.arguments))
-        messages.append({'role': 'tool', 'tool_call_id': call.id, 'content': out})
+res = client.chat.completions.create(model='gpt-4o-mini', messages=messages, tools=tools)
 ```
 
-### 5. Verify the final agent output
-Print the last assistant message—it should clearly synthesize the tool execution output.
+### 5. Verify the agent resolves the loop
+Run a prompt that requires external data; the model will call your function, read the response, and return a final sentence.
 
-```python
-print(messages[-1].content)
+```
+messages.append({'role': 'user', 'content': 'Weather in Kolkata?'})
+# run loop -> prints: 'It is 28C and humid in Kolkata.'
 ```
 
 ## The mistake almost everyone makes
 
-> ⚠️  Forgetting to feed both the assistant message (containing tool_calls) AND the tool execution results back to the message history. If you omit the assistant's initial tool call message, the API returns a 400 error complaining that a tool response exists without a matching request.
+> ⚠️  Forgetting to send the entire conversation history back on every iteration. The LLM is stateless—if you don't send the assistant's tool-call message along with the tool's result, the API throws a 400 error.
 
 ## X / Twitter thread (copy-paste ready)
 
-**1/** Building your first Python AI agent is way simpler than framework docs make it look. Here is the blueprint.
+**1/** You don't need LangChain to build an AI agent in Python. Here's how it actually works under the hood.
 
-**2/** Most devs get stuck because they try to learn three orchestration libraries at once. Don't bother. An agent is just a tool loop.
+**2/** At 1 AM yesterday, I trashed a bloated framework and rebuilt my agent loop in 40 lines of pure Python.
 
-**3/** Step 1: Define plain Python functions and format their schemas with Pydantic. No magic wrappers needed.
+**3/** 1. Define a normal Python function and give its JSON schema to the OpenAI client under the `tools` param.
 
-**4/** Step 2: Pass them into the standard client.chat.completions API using the tools argument.
+**4/** 2. If `message.tool_calls` exists, parse the arguments with json.loads and execute your function directly.
 
-**5/** Step 3: Run a while-loop. If the model triggers a tool call, run the function, append the result, and call the API again.
+**5/** 3. Append both the assistant message and the tool output back into your messages array, then call the API again.
 
-**6/** That is the entire secret. Once you understand the loop, you can build anything without bloat. What tool are you running first?
+**6/** Stop fighting framework abstractions before you understand the while-loop. Try it with vanilla Python tonight.
 
 ## LinkedIn version
 
-At 1am last night, I almost threw my laptop across the room trying to debug a broken dependency graph inside an agent orchestration framework.
+Spent two hours past midnight debugging an agent framework that wouldn't stop throwing cryptic recursion errors. I just wanted a simple script to check a database and answer a prompt.
 
-All I wanted was a quick Python script that pinged an API, inspected the output, and summarized the status. Instead, I had five layers of abstraction and zero visibility into what was failing.
+Out of pure frustration, I deleted the virtual environment and started over with just the base OpenAI client. No heavy abstractions, no black boxes.
 
-So I nuked the repo and rebuilt the whole concept with nothing but the base OpenAI client, a simple dictionary lookup, and a 20-line while-loop. It worked on the very first run.
+Turns out, an agent is shockingly simple. You send a user prompt and a list of tool definitions. The model responds with: 'Hey, run this function with these arguments.' You run the function, append the output to your message array with role 'tool', and call the model one more time.
 
-We need to stop pretending AI agents are mysterious black boxes. At its core, an agent is just an LLM outputting structured JSON arguments, a Python runner executing those arguments, and a loop feeding the output right back to the model until it finishes the task.
+That's it. It's a while-loop with an exit condition. When the model has enough context, it returns plain text instead of another tool call, and your loop terminates.
 
-Build the raw loop yourself before reaching for a third-party framework. You'll understand the moving parts—and your scripts won't break every time an abstraction library bumps its minor version.
+Frameworks are great once you hit production-scale routing, but if you're building your first agent, skip them. Write the loop yourself in 40 lines of Python first—you'll actually understand what breaks.
 
-#python #ai #softwareengineering #automation
+#python #ai #softwareengineering #buildinpublic
 
-_Tags: python, aiagents, programming, automation_
+_Tags: python, aiagents, openai, coding_
 
 ---
 *By Suman Giri — built with the CoderFact engine.*
