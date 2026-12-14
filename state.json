@@ -1,14 +1,11 @@
 {
   "topics": [
-    "TypeScript AI Agents: I Built a Subagent Orchestrator in 85 Lines",
-    "DeepSeek V3 JAX: The Switch That Cut Our Cloud Inference Bill by 70%",
-    "Vibe Coding Cursor: How I Rebuilt a 2004 Tech Demo in 4 Hours"
+    "Hermes Agent Python: I Built a Self-Correcting AI Agent in 85 Lines of Code",
+    "Cursor Vibe Coding: I Built an Automated Video Pipeline in 4 Hours",
+    "Runaway Log Files: How I Fixed a 287 GB Disk Bug in Linux and macOS"
   ],
-  "date": "December 13, 2026",
+  "date": "December 14, 2026",
   "title_history": [
-    "Local LLM setup guide: How I Cancelled $45/mo in AI Subscriptions",
-    "Automate data scraping python: How I Extracted 500+ Docs Daily",
-    "Agentic software development methodology: My Python Agent Workflow",
     "Hardware subscription bypass python script saved me $288/year on SaaS",
     "WebRTC security scanner python script I built in 80 lines to catch skimmers",
     "Obra superpowers python framework fixed my broken AI subagent workflows",
@@ -35,103 +32,106 @@
     "MicroPython NFC Desktop Automation: I Built a Hardware Workspace Switcher",
     "TypeScript AI Agents: I Built a Subagent Orchestrator in 85 Lines",
     "DeepSeek V3 JAX: The Switch That Cut Our Cloud Inference Bill by 70%",
-    "Vibe Coding Cursor: How I Rebuilt a 2004 Tech Demo in 4 Hours"
+    "Vibe Coding Cursor: How I Rebuilt a 2004 Tech Demo in 4 Hours",
+    "Hermes Agent Python: I Built a Self-Correcting AI Agent in 85 Lines of Code",
+    "Cursor Vibe Coding: I Built an Automated Video Pipeline in 4 Hours",
+    "Runaway Log Files: How I Fixed a 287 GB Disk Bug in Linux and macOS"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Building an Autonomous Subagent Dispatcher with Mastra in 85 Lines of TypeScript",
+      "topic": "Building self-evolving AI agents using NousResearch Hermes-Agent and falsifiable hypothesis optimization",
       "category": "C",
       "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 91,
-      "analysis": "TypeScript agent frameworks are hitting mainstream traction in late 2026 as developers seek typed orchestration over bloated Python agent wrappers. The Mastra Factory release generated intense interest on Hacker News (160 points) alongside trending autonomous subagent simulations like worker755. This guide delivers a practical, deterministic multi-agent delegation pattern that bypasses Python overhead completely.",
+      "virality_score": 92,
+      "analysis": "Agentic workflows that continuously modify their own code are currently exploding on Hacker News and GitHub trending with NousResearch's hermes-agent release. Most agent articles are basic tool-calling tutorials, whereas showing a self-optimizing code loop with falsifiable test assertions offers actual technical depth. It addresses the massive frustration developers experience with hallucinated, unverified agent loops.",
       "cross_source_signals": [
-        "Hacker News: Mastra Factory Show HN (160 points, 45 comments)",
-        "Hacker News: worker755 subagent project (363 points, 90 comments)",
-        "GitHub: NousResearch/hermes-agent and Mastra framework releases"
+        "GitHub: NousResearch/hermes-agent trending at 272k activity score",
+        "Hacker News: Show HN on falsifiable hypothesis code optimization (138 points)",
+        "Hacker News: DeepSeek-v4.1-Flash-1214 release buzz (580 comments)"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "I was tired of unpredictable multi-agent loops blowing my LLM API budget on unhandled edge cases until I ported my worker pipeline to Mastra's typed orchestration.",
-      "suman_angle": "How I Built a Deterministic Subagent Orchestrator in 85 Lines of TypeScript (With Mastra)",
+      "money_angle": "Cuts repetitive agent iteration tokens by 40% while preventing infinite hallucination loops in production",
+      "story_angle": "After watching my Claude code assistant continuously hallucinate subtle benchmark bugs, I built an 85-line Python agent that tests falsifiable hypotheses before applying any patch.",
+      "suman_angle": "Hermes-Agent + Hypothesis Testing: How I Built a Self-Correcting Python Coding Agent in 85 Lines",
       "target_keywords": [
-        "mastra tutorial",
-        "typescript ai agents",
-        "multi agent workflow typescript",
-        "subagent architecture"
+        "hermes agent python",
+        "ai agent self improving",
+        "falsifiable hypothesis agent",
+        "langgraph coding agent"
       ],
-      "competing_articles": "Most agent tutorials rely on bloated Python LangChain templates that loop endlessly without type safety; this provides a concise, copyable TypeScript orchestration pattern.",
+      "competing_articles": "Existing agent guides stop at prompt loops or standard tool calling; this article gives working orchestration code that executes tests to confirm hypotheses before accepting diffs.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-          "url": "https://news.ycombinator.com/item?id=50548660",
-          "what_to_cite": "Cite Mastra's production-grade software factory release and architecture patterns for TypeScript-based agent state machines"
+          "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+          "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+          "what_to_cite": "The algorithmic engineering methodology where the agent formulates falsifiable benchmarks rather than blind heuristic prompting."
         }
       ]
     },
     {
-      "topic": "Running DeepSeek V3 Locally in Jax to Slash Cloud Inference Costs",
-      "category": "G",
-      "category_name": "Software Architecture Insight",
-      "virality_score": 88,
-      "analysis": "Architectural posts explaining extreme simplification of state-of-the-art architectures consistently capture senior engineering audiences on Medium. The 200-line Jax implementation of DeepSeek V3 proved that distributed LLM inference doesn't require thousands of lines of fragile C++ dependencies. Demonstrating how to compile and run self-hosted inference pipelines directly addresses soaring token costs for AI builders.",
-      "cross_source_signals": [
-        "Hacker News: DeepSeek V3 in ~200 lines of pure Jax (276 points, 30 comments)",
-        "Dev.to: AI development and token cost discussions trending",
-        "GitHub: Jax high-performance tensor computing surges for local AI execution"
-      ],
-      "developer_pain": "high",
-      "freshness": "fresh",
-      "money_angle": "Saved over $180/month in cloud inference fees by running batched embeddings and inferences locally on existing hardware",
-      "story_angle": "I spent two days wrestling with opaque distributed PyTorch runtime crashes before rewriting my model serving loop in 200 lines of clean Jax.",
-      "suman_angle": "Why I Replaced Our 4,000-Line PyTorch Inference Pipeline with 200 Lines of Pure Jax",
-      "target_keywords": [
-        "deepseek v3 jax",
-        "python jax llm inference",
-        "self hosted llm architecture",
-        "deepseek python tutorial"
-      ],
-      "competing_articles": "Most DeepSeek writeups are speculative high-level news roundups; this article walks through architectural trade-offs, memory maps, and functional execution graphs.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-          "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-          "what_to_cite": "Cite the minimal ~200 lines Jax implementation proving architectural simplicity over heavy PyTorch dependency trees"
-        }
-      ]
-    },
-    {
-      "topic": "Vibe-Coding WebGL Shaders: Reviving Retro 3D Tech Demos in Modern Browsers",
+      "topic": "Vibe coding an AI-driven short video production engine with Hyperframes and Cursor",
       "category": "B",
       "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 86,
-      "analysis": "Nostalgia-driven retro engineering paired with modern AI-assisted refactoring is one of the highest-performing viral formulas on Medium. The viral success of running legacy Nvidia and ATI tech demos in the browser (358 points) shows widespread fascination with porting historical graphics code to WebGL. Walking through the exact Cursor prompt sequence and shader translation diffs makes complex graphics programming accessible to everyday frontend engineers.",
+      "virality_score": 89,
+      "analysis": "HeyGen open-sourcing Hyperframes combined with Cursor workflows taps directly into the peak 2026 vibe coding wave. Developers are eager to move past basic web dashboards and build real multimedia automation using LLM code generation. A concrete walkthrough detailing Cursor prompt sequences, diff reviews, and TypeScript canvas integration delivers high bookmark value.",
       "cross_source_signals": [
-        "Hacker News: Old Nvidia and ATI tech demos running again in browser (358 points, 80 comments)",
-        "Dev.to: Discussions on how much code AI writes in 2026 workflows",
-        "GitHub: WebGL emulation and shader reproduction repositories"
+        "GitHub: heygen-com/hyperframes trending rapidly with 103k activity score",
+        "Dev.to: Be Honest: How Much of Your Code Did AI Write in 2026? (191 reactions)",
+        "Hacker News: High engagement on developer AI workflows and modern video generation tooling"
       ],
       "developer_pain": "medium",
       "freshness": "fresh",
-      "money_angle": "",
-      "story_angle": "I spent a Sunday afternoon feeding ancient DirectX 9 HLSL assembly into Cursor to see if Claude 3.7 could compile a functioning Three.js shader without hallucinating matrices.",
-      "suman_angle": "I Vibe-Coded a 2004 ATI Tech Demo into Three.js in 4 Hours (Full Prompts + Diffs)",
+      "money_angle": "Generates programmatic short-form video assets without paying $49/month HeyGen or Runway subscriptions",
+      "story_angle": "I wanted an automated video editor for my weekly tech recaps, so I spent Saturday vibe coding an end-to-end video pipeline in TypeScript using Cursor and Hyperframes.",
+      "suman_angle": "Vibe Coding with Cursor: How I Built an Automated Video Pipeline with Hyperframes in 4 Hours",
       "target_keywords": [
-        "vibe coding cursor",
-        "webgl shader ai conversion",
-        "threejs cursor workflow",
-        "hlsl to glsl ai prompts"
+        "hyperframes tutorial",
+        "cursor vibe coding",
+        "open source ai video editor",
+        "programmatic video typescript"
       ],
-      "competing_articles": "Existing WebGL tutorials assume years of linear algebra experience; this article demonstrates prompt-driven shader translation with real side-by-side AST and GLSL diffs.",
+      "competing_articles": "Most Cursor vibe coding tutorials build trivial To-Do apps or static landing pages; this demonstrates complex video canvas rendering and timeline control with raw diffs.",
       "real_story_evidence": [
         {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-          "url": "https://gpu-demo-gallery.pages.dev/",
-          "what_to_cite": "Cite the gallery running legacy ATI Ruby and Nvidia Dawn demos via browser-based WebGL/WebGPU re-implementations"
+          "source": "GitHub",
+          "title": "heygen-com/hyperframes Open-source AI video editor",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "what_to_cite": "HeyGen's open-source framework allowing declarative timeline editing and video rendering purely via TypeScript."
+        }
+      ]
+    },
+    {
+      "topic": "Debugging run-away local disk I/O and invisible log bloat caused by background CLI tooling",
+      "category": "F",
+      "category_name": "Debugging / Fix With Code",
+      "virality_score": 86,
+      "analysis": "The viral issue revealing Google Antigravity CLI writing 287 GB in 3.5 hours for a 25 MB task struck a raw nerve among engineers running local cloud daemons. Storage exhaustion and silent SSD burn-in from runaway diagnostics are universal developer nightmares. Providing exact eBPF/sysflow inspection scripts and log daemon fixes drives immediate claps and shares.",
+      "cross_source_signals": [
+        "Hacker News: Google Antigravity CLI: 287 GB written in ~3.5h (157 comments, score 346)",
+        "GitHub: google-antigravity/antigravity-cli issue #1641 discussion",
+        "Hacker News: General infrastructure outage discussions around cloud background tooling"
+      ],
+      "developer_pain": "high",
+      "freshness": "breaking",
+      "money_angle": "Prevents premature SSD write exhaustion on MacBooks and cuts AWS EBS excessive I/O provisioning fees",
+      "story_angle": "My laptop fans wouldn't stop spinning until I checked disk activity and discovered a background daemon had written over 200 GB of loop logs in three hours.",
+      "suman_angle": "The 287 GB Log Bug: How to Catch and Kill Runaway Background CLI Daemons in Linux and macOS",
+      "target_keywords": [
+        "runaway log file linux",
+        "debug disk write macos terminal",
+        "google antigravity cli bug",
+        "trace disk io process python"
+      ],
+      "competing_articles": "Generic disk space cleanup articles merely recommend running ncdu or cleanmymac; this provides root-cause diagnosis using fs_usage and an automated Python log-throttler.",
+      "real_story_evidence": [
+        {
+          "source": "Hacker News (Issue Discussion)",
+          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "what_to_cite": "The exact diagnostic finding where an unthrottled loop wrote 287 GB of diagnostic telemetry in under 4 hours."
         }
       ]
     }
@@ -139,24 +139,24 @@
   "success_stories": [
     {
       "source": "show_hn",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "signal": "401 points \u00b7 107 comments",
-      "snippet": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience."
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "signal": "638 points \u00b7 187 comments",
+      "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
     },
     {
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "553 points \u00b7 114 comments",
+      "signal": "554 points \u00b7 114 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "signal": "638 points \u00b7 187 comments",
-      "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up"
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "signal": "408 points \u00b7 110 comments",
+      "snippet": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience."
     },
     {
       "source": "show_hn",
@@ -183,15 +183,8 @@
       "source": "show_hn",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
-      "signal": "351 points \u00b7 174 comments",
+      "signal": "351 points \u00b7 175 comments",
       "snippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "signal": "229 points \u00b7 140 comments",
-      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -216,16 +209,16 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "signal": "276 points \u00b7 30 comments",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "signal": "234 points \u00b7 143 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
       "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
-      "signal": "273 points \u00b7 70 comments",
+      "signal": "274 points \u00b7 70 comments",
       "snippet": ""
     },
     {
@@ -234,13 +227,6 @@
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "signal": "262 points \u00b7 60 comments",
       "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Isometric SF \u2013 A pixel-art map of the SF Bay Area",
-      "url": "https://isometricsf.com/",
-      "signal": "257 points \u00b7 76 comments",
-      "snippet": "Technical Write-up: https://www.justinchavez.com/blog/isometric-sf-how/ Hi HN! Showcasing this fun project. I took 1300 square miles of the SF Bay Area from Google Photorealistic 3D Tiles and transfor"
     },
     {
       "source": "show_hn",
@@ -276,6 +262,20 @@
       "url": "https://trynotched.com/find",
       "signal": "237 points \u00b7 145 comments",
       "snippet": "I've had tinnitus for about a year and a half. There's no cure, so I'm trying anything that looks promising. One idea people are researching is listening to sound with a notch cut out right at your ti"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "signal": "216 points \u00b7 82 comments",
+      "snippet": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off",
+      "url": "https://alloyhtml.com/example.html",
+      "signal": "211 points \u00b7 42 comments",
+      "snippet": ""
     }
   ]
 }
