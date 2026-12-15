@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Hermes Agent Python: I Built a Self-Correcting AI Agent in 85 Lines of Code",
-    "Cursor Vibe Coding: I Built an Automated Video Pipeline in 4 Hours",
-    "Runaway Log Files: How I Fixed a 287 GB Disk Bug in Linux and macOS"
+    "Agentic Skills Python Engine: I Built One in 80 Lines of Code",
+    "TypeScript Runtime Type Safety: 3 Leaks the Compiler Ignored",
+    "Floor Plans as Code: My Python Script Generates SVGs Instantly"
   ],
-  "date": "December 14, 2026",
+  "date": "December 16, 2026",
   "title_history": [
-    "Hardware subscription bypass python script saved me $288/year on SaaS",
-    "WebRTC security scanner python script I built in 80 lines to catch skimmers",
-    "Obra superpowers python framework fixed my broken AI subagent workflows",
     "Granola alternative Python: How I Built a Local Meeting AI in 90 Lines",
     "Audio to MIDI Python model: I Trained a 60x Smaller AI on a Single GPU",
     "Misa77 vs zstd: Why I Switched and Cut Decompression Time by 3x",
@@ -35,103 +32,92 @@
     "Vibe Coding Cursor: How I Rebuilt a 2004 Tech Demo in 4 Hours",
     "Hermes Agent Python: I Built a Self-Correcting AI Agent in 85 Lines of Code",
     "Cursor Vibe Coding: I Built an Automated Video Pipeline in 4 Hours",
-    "Runaway Log Files: How I Fixed a 287 GB Disk Bug in Linux and macOS"
+    "Runaway Log Files: How I Fixed a 287 GB Disk Bug in Linux and macOS",
+    "Agentic Skills Python Engine: I Built One in 80 Lines of Code",
+    "TypeScript Runtime Type Safety: 3 Leaks the Compiler Ignored",
+    "Floor Plans as Code: My Python Script Generates SVGs Instantly"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Building self-evolving AI agents using NousResearch Hermes-Agent and falsifiable hypothesis optimization",
+      "topic": "Building a custom .agents engineering skills directory for LLM orchestration",
       "category": "C",
       "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 92,
-      "analysis": "Agentic workflows that continuously modify their own code are currently exploding on Hacker News and GitHub trending with NousResearch's hermes-agent release. Most agent articles are basic tool-calling tutorials, whereas showing a self-optimizing code loop with falsifiable test assertions offers actual technical depth. It addresses the massive frustration developers experience with hallucinated, unverified agent loops.",
+      "virality_score": 91,
+      "analysis": "Agentic skills frameworks are blowing up on GitHub as developers move away from bloated monolithic agent libraries toward structured file-based skill directories. Matt Pocock's trending repository captures massive interest by showing how modular skills in an `.agents` directory let models execute deterministic code tasks. This article will dominate because it bridges the gap between theoretical multi-agent setups and clean, copy-pasteable directory-driven tool architectures.",
       "cross_source_signals": [
-        "GitHub: NousResearch/hermes-agent trending at 272k activity score",
-        "Hacker News: Show HN on falsifiable hypothesis code optimization (138 points)",
-        "Hacker News: DeepSeek-v4.1-Flash-1214 release buzz (580 comments)"
+        "GitHub: mattpocock/skills trending with shell/agent skills architecture",
+        "GitHub: obra/superpowers trending with agentic skills framework",
+        "Hacker News: Principles of Loop Engineering discussion hitting 319 comments"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "Cuts repetitive agent iteration tokens by 40% while preventing infinite hallucination loops in production",
-      "story_angle": "After watching my Claude code assistant continuously hallucinate subtle benchmark bugs, I built an 85-line Python agent that tests falsifiable hypotheses before applying any patch.",
-      "suman_angle": "Hermes-Agent + Hypothesis Testing: How I Built a Self-Correcting Python Coding Agent in 85 Lines",
+      "money_angle": "",
+      "story_angle": "I was constantly rewriting custom prompt wrappers and brittle tool calls until I restructured my project using an isolated `.agents` skill directory.",
+      "suman_angle": "How I Built an Agentic Skill Engine in 80 Lines of Python (Straight from My .agents Directory)",
       "target_keywords": [
-        "hermes agent python",
-        "ai agent self improving",
-        "falsifiable hypothesis agent",
-        "langgraph coding agent"
+        "agentic skills python",
+        "matt pocock skills tutorial",
+        "build ai agent tools",
+        "llm skills directory architecture"
       ],
-      "competing_articles": "Existing agent guides stop at prompt loops or standard tool calling; this article gives working orchestration code that executes tests to confirm hypotheses before accepting diffs.",
+      "competing_articles": "Most agent articles lean on LangChain or heavy frameworks; Suman demonstrates a zero-dependency filesystem-based agent tool-dispatch pattern in clean Python.",
+      "real_story_evidence": []
+    },
+    {
+      "topic": "Auditing and fixing subtle type holes in production TypeScript codebases",
+      "category": "G",
+      "category_name": "Software Architecture Insight",
+      "virality_score": 86,
+      "analysis": "TypeScript fatigue and 'the illusion of safety' are sparking heated debates across Dev.to and Hacker News as teams discover that runtime bugs bypass compiler checks. Senior engineers are actively rethinking their boundary validation patterns to eliminate silent `any` leaks and unvalidated API responses. A pragmatic, battle-tested architectural guide showing exact runtime schema boundaries using lightweight validators will attract huge developer traffic.",
+      "cross_source_signals": [
+        "Dev.to: 'TypeScript Is Not Your Friend: The Illusion of Safety' trending #1",
+        "Hacker News: Discussion on LLM-era code safety and static analysis blindspots",
+        "GitHub: Rising stars around strict boundary validation and Zod-free micro-parsers"
+      ],
+      "developer_pain": "high",
+      "freshness": "fresh",
+      "money_angle": "",
+      "story_angle": "A silent type mismatch in our internal API passed every TypeScript build step and caused a 4-hour production outage before I overhauled our schema boundary layer.",
+      "suman_angle": "The TypeScript Safety Illusion: 3 Production Leaks the Compiler Ignored (And How I Fixed Them)",
+      "target_keywords": [
+        "typescript runtime type safety",
+        "typescript illusion of safety fix",
+        "safe typescript architecture",
+        "typescript boundary validation pattern"
+      ],
+      "competing_articles": "Most TypeScript articles debate dogma without practical solutions; this offers 3 concrete architectural refactors with before-and-after code diffs.",
+      "real_story_evidence": []
+    },
+    {
+      "topic": "Building an automated architectural floor-plan generator using code",
+      "category": "D",
+      "category_name": "AI Automation Across Domains",
+      "virality_score": 89,
+      "analysis": "Domain-specific design automation is surging as non-coders and CAD professionals seek code-first tools that eliminate expensive proprietary software suites. ArchLang demonstrated overwhelming community demand on Hacker News by compiling programmatic spatial declarations directly into standard DXF, SVG, and PDF layouts. Demonstrating how to automate multi-room architectural blueprint drafting via a lightweight Python script bridges software engineering into real-world AEC automation.",
+      "cross_source_signals": [
+        "Hacker News: Show HN ArchLang \u2013 floor plans as code hitting 274 points and 70 comments",
+        "GitHub: Growing demand for CAD/BIM automation scripting tools",
+        "Dev.to: Interest in programmatic SVG/vector generation for physical design"
+      ],
+      "developer_pain": "medium",
+      "freshness": "breaking",
+      "money_angle": "Saves hundreds of dollars per month on proprietary architectural CAD licenses by using automated code-to-vector compilers.",
+      "story_angle": "While helping a friend plan an office remodel, I got fed up with clunky $80/month CAD licenses and automated our entire 2D blueprint generation using code.",
+      "suman_angle": "Automating Architectural Floor Plans: How I Generated Production SVGs in 85 Lines of Python",
+      "target_keywords": [
+        "floor plans as code python",
+        "programmatic cad generation",
+        "archlang alternative python",
+        "generate blueprint svg python"
+      ],
+      "competing_articles": "Most AEC posts require heavy Blender or AutoCAD plugins; this shows a direct, lightweight script compiling spatial definitions straight into SVG/PDF.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-          "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
-          "what_to_cite": "The algorithmic engineering methodology where the agent formulates falsifiable benchmarks rather than blind heuristic prompting."
-        }
-      ]
-    },
-    {
-      "topic": "Vibe coding an AI-driven short video production engine with Hyperframes and Cursor",
-      "category": "B",
-      "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 89,
-      "analysis": "HeyGen open-sourcing Hyperframes combined with Cursor workflows taps directly into the peak 2026 vibe coding wave. Developers are eager to move past basic web dashboards and build real multimedia automation using LLM code generation. A concrete walkthrough detailing Cursor prompt sequences, diff reviews, and TypeScript canvas integration delivers high bookmark value.",
-      "cross_source_signals": [
-        "GitHub: heygen-com/hyperframes trending rapidly with 103k activity score",
-        "Dev.to: Be Honest: How Much of Your Code Did AI Write in 2026? (191 reactions)",
-        "Hacker News: High engagement on developer AI workflows and modern video generation tooling"
-      ],
-      "developer_pain": "medium",
-      "freshness": "fresh",
-      "money_angle": "Generates programmatic short-form video assets without paying $49/month HeyGen or Runway subscriptions",
-      "story_angle": "I wanted an automated video editor for my weekly tech recaps, so I spent Saturday vibe coding an end-to-end video pipeline in TypeScript using Cursor and Hyperframes.",
-      "suman_angle": "Vibe Coding with Cursor: How I Built an Automated Video Pipeline with Hyperframes in 4 Hours",
-      "target_keywords": [
-        "hyperframes tutorial",
-        "cursor vibe coding",
-        "open source ai video editor",
-        "programmatic video typescript"
-      ],
-      "competing_articles": "Most Cursor vibe coding tutorials build trivial To-Do apps or static landing pages; this demonstrates complex video canvas rendering and timeline control with raw diffs.",
-      "real_story_evidence": [
-        {
-          "source": "GitHub",
-          "title": "heygen-com/hyperframes Open-source AI video editor",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "what_to_cite": "HeyGen's open-source framework allowing declarative timeline editing and video rendering purely via TypeScript."
-        }
-      ]
-    },
-    {
-      "topic": "Debugging run-away local disk I/O and invisible log bloat caused by background CLI tooling",
-      "category": "F",
-      "category_name": "Debugging / Fix With Code",
-      "virality_score": 86,
-      "analysis": "The viral issue revealing Google Antigravity CLI writing 287 GB in 3.5 hours for a 25 MB task struck a raw nerve among engineers running local cloud daemons. Storage exhaustion and silent SSD burn-in from runaway diagnostics are universal developer nightmares. Providing exact eBPF/sysflow inspection scripts and log daemon fixes drives immediate claps and shares.",
-      "cross_source_signals": [
-        "Hacker News: Google Antigravity CLI: 287 GB written in ~3.5h (157 comments, score 346)",
-        "GitHub: google-antigravity/antigravity-cli issue #1641 discussion",
-        "Hacker News: General infrastructure outage discussions around cloud background tooling"
-      ],
-      "developer_pain": "high",
-      "freshness": "breaking",
-      "money_angle": "Prevents premature SSD write exhaustion on MacBooks and cuts AWS EBS excessive I/O provisioning fees",
-      "story_angle": "My laptop fans wouldn't stop spinning until I checked disk activity and discovered a background daemon had written over 200 GB of loop logs in three hours.",
-      "suman_angle": "The 287 GB Log Bug: How to Catch and Kill Runaway Background CLI Daemons in Linux and macOS",
-      "target_keywords": [
-        "runaway log file linux",
-        "debug disk write macos terminal",
-        "google antigravity cli bug",
-        "trace disk io process python"
-      ],
-      "competing_articles": "Generic disk space cleanup articles merely recommend running ncdu or cleanmymac; this provides root-cause diagnosis using fs_usage and an automated Python log-throttler.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Issue Discussion)",
-          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-          "what_to_cite": "The exact diagnostic finding where an unthrottled loop wrote 287 GB of diagnostic telemetry in under 4 hours."
+          "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+          "url": "https://playground.archlang.uk/",
+          "what_to_cite": "ArchLang compiles programmatic floor plans directly to SVG/DXF/PDF layouts, hitting 274 points on Show HN."
         }
       ]
     }
@@ -148,14 +134,14 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "554 points \u00b7 114 comments",
+      "signal": "554 points \u00b7 115 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "signal": "408 points \u00b7 110 comments",
+      "signal": "410 points \u00b7 111 comments",
       "snippet": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience."
     },
     {
@@ -188,6 +174,13 @@
     },
     {
       "source": "show_hn",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "signal": "220 points \u00b7 27 comments",
+      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
+    },
+    {
+      "source": "show_hn",
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "http://themouseless.dev/vim/",
       "signal": "315 points \u00b7 124 comments",
@@ -209,13 +202,6 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "signal": "234 points \u00b7 143 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
       "signal": "274 points \u00b7 70 comments",
@@ -233,6 +219,13 @@
       "title": "Show HN: ExitPath \u2013 Open-source ways out of Slack, Notion and Microsoft 365",
       "url": "https://exitpath-ruddy.vercel.app/",
       "signal": "253 points \u00b7 94 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "signal": "236 points \u00b7 144 comments",
       "snippet": ""
     },
     {
@@ -269,13 +262,6 @@
       "url": "https://p.migdal.pl/kanly/",
       "signal": "216 points \u00b7 82 comments",
       "snippet": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off",
-      "url": "https://alloyhtml.com/example.html",
-      "signal": "211 points \u00b7 42 comments",
-      "snippet": ""
     }
   ]
 }
