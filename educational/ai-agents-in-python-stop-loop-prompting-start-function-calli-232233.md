@@ -1,167 +1,159 @@
 # AI Agents in Python: Stop Loop-Prompting, Start Function Calling
 
-_How I finally got a Python script to do actual work instead of just hallucinating text at 1 AM._
+_How to wire up a real execution loop in 40 lines of Python without heavy frameworks._
 
 ## Scroll-stopping hooks
 
-**Hook 1.** Most 'AI agents' on GitHub are just infinite while-loops wrapping an OpenAI API call. Here is how you build a real one that actually runs tools.
+**Hook 1.** I spent 3 hours last night fighting LangChain docs just to make an LLM run a terminal command. Threw it out, wrote a 30-line while-loop, and it finally worked.
 
-**Hook 2.** I spent three hours debugging why my AI agent kept inventing fake shell commands. The fix took four lines of function-calling code.
+**Hook 2.** Most 'AI agents' are just while-loops with extra steps and expensive abstraction layers.
 
-**Hook 3.** If your Python AI script can't touch your local filesystem or call an external API safely, it isn't an agent—it's just an expensive chatbot.
+**Hook 3.** Stop passing raw markdown text back and forth to GPT-4 and expecting it to execute code reliably.
 
-**Hook 4.** Stop using massive, black-box agent frameworks until you've written a basic tool-calling loop in raw Python first.
+**Hook 4.** If your AI agent breaks every time OpenAI tweaks a model response, you built a prompt chain, not an agent.
 
-**Hook 5.** Built my first actual working AI agent last night at 1 AM. It didn't require LangChain, AutoGPT, or 50 dependencies—just standard Python and `pydantic`.
+**Hook 5.** Built a clean Python AI agent at 1am because I was sick of copy-pasting terminal output into ChatGPT.
 
 ## 7 tips that actually move the needle
 
-### Tip 1. Use `pydantic` to declare your agent's tool schemas instead of writing raw JSON schemas by hand.
-_Why it matters:_ It prevents runtime type errors and automatically generates strict JSON schemas that LLMs actually respect.
+### Tip 1. Use raw pydantic and openai function calling instead of full agent frameworks
+_Why it matters:_ Framework abstractions hide the event loop and make debugging context windows a nightmare.
 
 ```python
-from pydantic import BaseModel, Field
-class FetchUrl(BaseModel):
-    url: str = Field(description='The full HTTP URL to scrape')
+from pydantic import BaseModel
+class ReadFile(BaseModel):
+    filepath: str
 ```
 
-### Tip 2. Pass function definitions directly inside the OpenAI `tools` array using `model_dump()`.
-_Why it matters:_ It keeps your code clean and ensures your schema stays perfectly synced with your Python functions.
+### Tip 2. Always enforce strict=True on model tool definitions
+_Why it matters:_ It guarantees the LLM output perfectly matches your schema every single time, avoiding JSON parse errors.
 
 ```
-tools = [{'type': 'function', 'function': {'name': 'fetch', 'parameters': FetchUrl.model_json_schema()}}]
+client.chat.completions.create(
+    model='gpt-4o-mini', tools=tools, response_format={'type': 'json_object'}
+)
 ```
 
-### Tip 3. Set `tool_choice='auto'` and inspect `response.choices[0].message.tool_calls` before executing anything.
-_Why it matters:_ The model will tell you *which* tool to run and hand you the validated arguments ready to parse.
+### Tip 3. Return execution errors directly back to the model context
+_Why it matters:_ Agents self-correct automatically if you feed tracebacks straight back as tool responses.
 
 ```
-if message.tool_calls:
-    tool_call = message.tool_calls[0]
-    args = json.loads(tool_call.function.arguments)
+except Exception as e:
+    messages.append({'role': 'tool', 'tool_call_id': call.id, 'content': str(e)})
 ```
 
-### Tip 4. Execute the matching local Python function using a mapping dictionary instead of dangerous `eval()` calls.
-_Why it matters:_ Using `eval()` on LLM outputs is how you accidentally delete your home directory.
+### Tip 4. Set an explicit hard limit on the while-loop iteration counter
+_Why it matters:_ Unbounded tool loops will burn through your API credit quota in seconds if the model gets stuck.
 
 ```
-TOOL_MAP = {'fetch': run_fetch_logic}
-result = TOOL_MAP[tool_call.function.name](**args)
+MAX_TURNS = 10
+for _ in range(MAX_TURNS):
+    # agent step logic
 ```
 
-### Tip 5. Append the tool's execution result back to the conversation history as a message with `role='tool'`.
-_Why it matters:_ The LLM needs to see the tool's output to process the next step or answer your prompt.
+### Tip 5. Use tenacity for retrying tool calls on network timeouts
+_Why it matters:_ Base LLM calls flake occasionally—retrying at the HTTP layer keeps your agent loop clean.
 
-```
-messages.append({'role': 'tool', 'tool_call_id': tool_call.id, 'content': str(result)})
-```
-
-### Tip 6. Cap your main Execution Loop with `max_iterations = 5` to avoid burning API credits on infinite loops.
-_Why it matters:_ If an agent gets confused, it will happily ping OpenAI 500 times in 30 seconds unless you stop it.
-
-```
-for _ in range(5):
-    response = client.chat.completions.create(...)
-    if not response.choices[0].message.tool_calls: break
+```python
+from tenacity import retry, stop_after_attempt
+@retry(stop=stop_after_attempt(3))
+def call_api(): pass
 ```
 
-### Tip 7. Log raw LLM responses to a local `.log` file or use `rich.console` for colored terminal outputs.
-_Why it matters:_ When an agent fails silently, you need to see whether it chose the wrong tool or failed to parse the arguments.
+### Tip 6. Isolate tool execution in subprocess.run with timeout flags
+_Why it matters:_ Prevents rogue LLM commands from hanging your main python script indefinitely.
+
+```python
+import subprocess
+res = subprocess.run(cmd, capture_output=True, text=True, timeout=5)
+```
+
+### Tip 7. Print colored terminal traces for system vs tool messages using rich
+_Why it matters:_ You need to visually split what the model thinks from what your local environment actually executed.
 
 ```python
 from rich import print
-print(f'[bold green]Agent chose tool:[/bold green] {tool_call.function.name}')
+print(f'[bold green]Tool Output:[/bold green] {output}')
 ```
 
 ## Step-by-step procedure
 
-### 1. Step 1: Set up dependencies
-Install the lightweight official client and Pydantic. Avoid heavy agent frameworks until you understand the underlying loop.
+### 1. Step 1: Set up a schema for local functions
+Define the exact function signature and parameters using standard Python dictionaries or Pydantic so the API knows what tools are available.
+
+```
+tools = [{'type': 'function', 'function': {'name': 'read_log', 'description': 'Reads log file', 'parameters': {'type': 'object', 'properties': {'filename': {'type': 'string'}}, 'required': ['filename']}}}]
+```
+
+### 2. Step 2: Map function names directly to Python callables
+Create a dictionary registry so your execution loop can dynamically invoke local code when requested by the model.
 
 ```python
-pip install openai pydantic
+def read_log(filename):
+    return open(filename).read()[-500:]
+
+tool_map = {'read_log': read_log}
 ```
 
-### 2. Step 2: Define your executable tool
-Write a plain Python function that does real work—like checking a file size or fetching data—and annotate its parameters using Pydantic.
+### 3. Step 3: Construct the execution while-loop
+Pass user input to the model inside a controlled loop, checking for tool execution requests on every turn.
+
+```
+messages = [{'role': 'user', 'content': 'Check server.log for errors'}]
+response = client.chat.completions.create(model='gpt-4o', messages=messages, tools=tools)
+```
+
+### 4. Step 4: Execute requested tools and append responses
+Parse `tool_calls`, invoke the target function locally, and append the output back to the context list as a 'tool' role.
+
+```
+tool_call = response.choices[0].message.tool_calls[0]
+result = tool_map[tool_call.function.name](**json.loads(tool_call.function.arguments))
+messages.append(response.choices[0].message)
+messages.append({'role': 'tool', 'tool_call_id': tool_call.id, 'content': str(result)})
+```
+
+### 5. Step 5: Run the loop again for final response synthesis
+Make a second completion call with the updated history so the LLM can interpret the raw function output for the user.
 
 ```python
-import os
-from pydantic import BaseModel, Field
-
-class ReadFile(BaseModel):
-    filepath: str = Field(description='Path to local file')
-
-def read_file(filepath: str) -> str:
-    return open(filepath).read() if os.path.exists(filepath) else 'File not found'
-```
-
-### 3. Step 3: Register tools with the LLM API
-Construct the OpenAI payloads so the model knows what tools exist and what inputs they expect.
-
-```
-tools = [{
-    'type': 'function',
-    'function': {
-        'name': 'read_file',
-        'description': 'Reads local file contents',
-        'parameters': ReadFile.model_json_schema()
-    }
-}]
-```
-
-### 4. Step 4: Implement the execution loop
-Call the model, check if it wants to invoke a tool, execute the function locally, and feed the result back to the model.
-
-```
-messages = [{'role': 'user', 'content': 'What is in requirements.txt?'}]
-response = client.chat.completions.create(model='gpt-4o-mini', messages=messages, tools=tools)
-if response.choices[0].message.tool_calls:
-    # Route to local function and append result
-    pass
-```
-
-### 5. Step 5: Run and verify local file access
-Execute the full script against a real local file and confirm the agent successfully reads the file without hallucinating content.
-
-```
-python agent.py
-# Output: 'The requirements.txt file contains: openai, pydantic.'
+final_resp = client.chat.completions.create(model='gpt-4o', messages=messages)
+print(final_resp.choices[0].message.content)
 ```
 
 ## The mistake almost everyone makes
 
-> ⚠️  Passing raw LLM strings straight into python's `eval()` or `exec()` to execute generated code. If the model hallucinates a bad shell command, it can wipe local files. Fix: Use strict Pydantic parsing and map function names explicitly to pre-written, safe local Python functions.
+> ⚠️  Appending tool output back into the message array as a 'user' or 'system' role instead of 'tool'. This breaks OpenAI's conversation state validation and drops tool call context—always set role='tool' and pass the exact tool_call_id.
 
 ## X / Twitter thread (copy-paste ready)
 
-**1/** Most 'AI agent' tutorials overcomplicate things with 10 abstractions you don't need.
+**1/** You don't need a massive framework to build a working AI agent in Python. (1/6)
 
-**2/** Last night at 1 AM, I got fed up with bloated frameworks and built a clean agent loop in raw Python using function calling. Here's how it works.
+**2/** Spent way too long fighting framework abstractions last night. Turns out a native while-loop + function calling is cleaner, faster, and actually easy to debug. (2/6)
 
-**3/** 1/ Use Pydantic to build tool schemas instead of manually writing JSON. It guarantees types match your Python functions.
+**3/** Tip 1: Define explicit JSON schemas for local functions. Don't rely on string parsing model responses—use native API tools. (3/6)
 
-**4/** 2/ Send tool schemas via `tools` array. Check `message.tool_calls`—if present, don't return text yet. Route to your local python functions.
+**4/** Tip 2: Catch script exceptions and feed error text straight back into the message context as a tool response. The model will self-correct on the next loop. (4/6)
 
-**5/** 3/ Pass the execution output back into the message history with `role='tool'`. Let the model digest the real data and print the final answer.
+**5/** Tip 3: Set a strict max-turn limit on your execution loop. An unbounded loop will wipe out your API credits when an execution step fails quietly. (5/6)
 
-**6/** Build it natively once so you actually understand what's happening under the hood. Full step-by-step breakdown coming to CoderFact!
+**6/** Wrote down the full minimal implementation for CoderFact—link below if you want to skip the setup headache. (6/6)
 
 ## LinkedIn version
 
-I spent half of last night fighting with an AI agent framework that kept hiding errors under five layers of abstractions.
+I hit a wall at 1am last night trying to debug an AI agent built with heavy python frameworks. The stack trace was ten layers deep, hiding what was actually being sent over the wire to OpenAI.
 
-At 1 AM, I wiped the project, opened a clean file, and wrote a simple Python loop using native tool calling and Pydantic schemas instead.
+So I scrapped the dependencies and rebuilt the agent using standard Python dictionaries and a 35-line while-loop.
 
-Turns out, a real agent only needs three core pieces: a Pydantic schema so the model knows what parameters to send, a dispatcher map that routes function names to local code safely, and a simple while-loop that feeds tool outputs back to the model until it finishes the task.
+Here is what I remembered: an agent is just a model deciding which function to call, executing that function locally, and feeding the output back into context until the task is complete.
 
-No magic. No massive dependency tree. Just predictable Python code that executes when the model asks it to.
+When you handle the execution loop natively, debugging becomes trivial. If a tool fails, you append the error message straight back to the context history. The model sees the stack trace and corrects its own arguments on the next turn.
 
-If you want to build automation tools that actually work, build the loop manually first before pulling in heavy frameworks. You'll save hours of debugging runtime hallucinations.
+Stop wrapping simple API calls in five layers of abstractions before you even test the execution flow natively.
 
-#python #aiengineering #backenddev #automation #coderfact
+python ai tech innovation softwareengineering
 
-_Tags: python, aiagents, pydantic, automation_
+_Tags: python, aiagents, openai, automation_
 
 ---
 *By Suman Giri — built with the CoderFact engine.*
