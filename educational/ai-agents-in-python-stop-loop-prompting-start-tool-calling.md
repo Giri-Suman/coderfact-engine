@@ -1,156 +1,171 @@
 # AI Agents in Python: Stop Loop-Prompting, Start Tool-Calling
 
-_How I built a self-correcting Python agent at 1 AM using just `smolagents` and 20 lines of code._
+_How I finally got an LLM to reliably run Python scripts instead of hallucinating shell commands at 1am._
 
 ## Scroll-stopping hooks
 
-**Hook 1.** I spent 3 hours last night re-inventing a while-loop for GPT-4 before realizing Python already solved this.
+**Hook 1.** I spent three hours last night trying to get an LLM to check a stock price, only for it to pretend it checked and hallucinate a random number.
 
-**Hook 2.** Most 'AI agents' are just expensive `while True` loops with bad error handling.
+**Hook 2.** Most 'AI agent' tutorials are just 400 lines of regex parsing JSON out of a raw completion response—stop doing that.
 
-**Hook 3.** If your agent crashes the moment an API returns a 404, you didn't build an agent—you built a brittle script.
+**Hook 3.** If your AI agent breaks the moment the LLM forgets a trailing comma in a JSON block, you built a brittle parser, not an agent.
 
-**Hook 4.** Stopped using LangChain for basic local agents. Here is the 15-line setup that actually works.
+**Hook 4.** Wrote my first Python agent that actually executes local terminal commands without melting down—turns out native tool calling was all I was missing.
 
-**Hook 5.** Building an AI agent isn't about writing complex prompts; it's about giving an LLM a Python interpreter and getting out of the way.
+**Hook 5.** Stop prompting LLMs with 'you are a helpful assistant that uses tools' and start passing actual function signatures.
 
 ## 7 tips that actually move the needle
 
-### Tip 1. Use HuggingFace `smolagents` for lightweight, code-first execution
-_Why it matters:_ It passes raw Python code to the LLM instead of clumsy JSON blobs, dropping latency significantly.
-
-```python
-from smolagents import CodeAgent, HfApiModel
-agent = CodeAgent(tools=[], model=HfApiModel())
-```
-
-### Tip 2. Decorate custom Python functions with `@tool` to expose them
-_Why it matters:_ The library auto-extracts type hints and docstrings into the LLM's system prompt.
+### Tip 1. Use LangChain's `@tool` decorator to bind Python functions directly
+_Why it matters:_ It automatically builds the JSON schema for the LLM so you don't have to write manual prompts describing your parameters.
 
 ```python
 @tool
 def fetch_user(user_id: int) -> dict:
-    """Fetches user data by ID."""
-    return {"id": user_id, "status": "active"}
+    """Fetches a user profile by ID."""
+    return db.get(user_id)
 ```
 
-### Tip 3. Set `max_steps` low during local dev to avoid infinite money-burn loops
-_Why it matters:_ If an agent gets stuck in a logic loop, it will eat your API credits in minutes without a cap.
+### Tip 2. Set `temperature=0` when executing structured tool calls
+_Why it matters:_ You want deterministic argument passing, not creative interpretation of your API parameters.
 
 ```
-agent.run("Fix this bug", max_steps=3)
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
 ```
 
-### Tip 4. Pass a sandboxed local environment using `DuckDuckGoSearchTool` for live context
-_Why it matters:_ Prevents the model from hallucinating outdated URLs or stale package versions.
+### Tip 3. Enforce strict schema validation using Pydantic `BaseModel`
+_Why it matters:_ Prevents the model from passing strings into integer fields before execution ever hits your tool code.
+
+```
+class QueryArgs(BaseModel):
+    limit: int = Field(description="Max records to pull")
+```
+
+### Tip 4. Wrap tool execution in a try-except block that returns error traces to the model
+_Why it matters:_ LLMs can self-correct runtime errors if you feed the stack trace back into the message history.
+
+```
+except Exception as e:
+    return f"Tool execution failed: {str(e)}. Try alternative parameters."
+```
+
+### Tip 5. Use `langgraph` state machines instead of while-loops for agent execution
+_Why it matters:_ Raw while-loops make infinite API calls when the model gets stuck; state graphs let you cap execution cycles.
+
+```
+builder = StateGraph(AgentState)
+builder.add_node("agent", call_model)
+builder.add_node("tools", ToolNode(tools))
+```
+
+### Tip 6. Log tool input and output payloads using `rich.console`
+_Why it matters:_ Debugging agent loops without clear visual cues for model decisions vs code outputs will drive you insane at night.
 
 ```python
-from smolagents import DuckDuckGoSearchTool
-agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=model)
+from rich import print
+print(f"[bold blue]Tool Call:[/bold blue] {response.tool_calls}")
 ```
 
-### Tip 5. Log raw agent thought traces using Python's standard `logging` module
-_Why it matters:_ You can't debug agent failures unless you read the exact code step it tried to execute.
-
-```python
-import logging
-logging.basicConfig(level=logging.INFO)
-```
-
-### Tip 6. Use `LiteLLM` as a proxy if switching between Ollama and OpenAI
-_Why it matters:_ It keeps your code vendor-agnostic so you can test locally on Llama 3 before deploying to GPT-4o.
-
-```python
-from smolagents import LiteLLModel
-model = LiteLLModel(model_id="ollama/llama3")
-```
-
-### Tip 7. Enforce strict return types on custom tools using Pydantic models
-_Why it matters:_ LLMs fail predictably when tool output schema shifts unexpectedly.
+### Tip 7. Limit system messages to task goals and explicit constraints
+_Why it matters:_ Overloading system prompts with step-by-step logic degrades tool selection accuracy.
 
 ```
-class QueryResult(BaseModel):
-    count: int
-    items: list[str]
+system_prompt = "You query local SQL databases. Never run DROP or DELETE commands."
 ```
 
 ## Step-by-step procedure
 
-### 1. Install the core dependencies
-Grab `smolagents` for the execution runtime and `duckduckgo-search` for external access.
+### 1. Install dependencies
+Pull in the modern ecosystem packages for tool-calling instead of parsing raw text strings.
 
 ```python
-pip install smolagents duckduckgo-search
+pip install langchain-openai langchain-core pydantic
 ```
 
-### 2. Initialize your model provider
-Set up your model reference—we'll use HuggingFace's free inference end-point for testing.
+### 2. Define a Python function as a tool
+Write standard Python with type hints and a clean docstring—the LLM reads the docstring to figure out when to run it.
 
 ```python
-from smolagents import HfApiModel, CodeAgent
-model = HfApiModel(model_id="Qwen/Qwen2.5-Coder-32B-Instruct")
-```
-
-### 3. Define a custom tool using native Python
-Write a standard Python function with explicit type annotations and a clear docstring.
-
-```python
-from smolagents import tool
+from langchain_core.tools import tool
 
 @tool
-def calculate_discount(price: float, discount_pct: float) -> float:
-    """Calculates final price after applying a percentage discount."""
-    return price * (1 - discount_pct / 100)
+def multiply(a: int, b: int) -> int:
+    """Multiplies two integers together."""
+    return a * b
 ```
 
-### 4. Instantiate the agent with your tools
-Pass your tool list into `CodeAgent`. This gives the LLM direct code-execution capabilities over these functions.
-
-```
-agent = CodeAgent(tools=[calculate_discount], model=model)
-```
-
-### 5. Run a multi-step query and verify output
-Ask the agent to solve a task that requires using the tool. Watch it plan, call the function, and return the result.
+### 3. Bind tools to the model
+Attach your tools directly to the model instance using native API bindings.
 
 ```python
-result = agent.run("If a laptop costs $1200 and has a 15% discount, what is the final price?")
-print(result)
+from langchain_openai import ChatOpenAI
+
+tools = [multiply]
+llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+llm_with_tools = llm.bind_tools(tools)
+```
+
+### 4. Construct the execution loop
+Check if the model payload contains a tool request—if it does, execute it and pass the result back.
+
+```python
+from langchain_core.messages import HumanMessage, ToolMessage
+
+messages = [HumanMessage("What is 43 times 12?")]
+ai_msg = llm_with_tools.invoke(messages)
+messages.append(ai_msg)
+
+for tool_call in ai_msg.tool_calls:
+    selected_tool = {"multiply": multiply}[tool_call["name"].lower()]
+    tool_output = selected_tool.invoke(tool_call["args"])
+    messages.append(ToolMessage(tool_output, tool_call_id=tool_call["id"]))
+```
+
+### 5. Get final response
+Invoke the model once more with the tool execution result included in the message history.
+
+```python
+final_response = llm_with_tools.invoke(messages)
+print(final_response.content)
 ```
 
 ## The mistake almost everyone makes
 
-> ⚠️  Writing docstrings without clear argument definitions. LLMs rely heavily on the docstring to map parameters—if you skip parameter descriptions, the agent will pass garbage inputs or crash during tool execution. Fix it by using standard Google or NumPy style docstrings for every `@tool`.
+> ⚠️  Relying on raw regex to parse tool calls out of standard completion strings. The fix: use native function calling (`bind_tools`) so the provider returns clean, pre-parsed JSON arguments.
 
 ## X / Twitter thread (copy-paste ready)
 
-**1/** Most dev tutorials overcomplicate AI agents with 500 lines of boilerplate.
+**1/** Building your first AI agent in Python doesn't require 500 lines of regex. Here is how to write one that works in 5 minutes 🧵
 
-**2/** Spent last night breaking down how agent loops actually function. You don't need massive frameworks.
+**2/** I spent hours last night debugging string parses because the model dropped a double quote. Stop doing raw text parsing.
 
-**3/** 1/ Stop using JSON schema strings for tools. Use code-exec agents like HuggingFace `smolagents`. The model just writes clean Python calls.
+**3/** Tip 1: Use proper type annotations and docstrings. Modern LLMs use your function signatures as the actual system prompt for tool usage.
 
-**4/** 2/ Always annotate your tool arguments explicitly. The LLM reads the docstring and types to build the execution context.
+**4/** Tip 2: Bind tools directly with `.bind_tools()`. This forces the API to return structured payloads instead of guessing inside Markdown code blocks.
 
-**5/** 3/ Cap your max steps locally (`max_steps=3`). Ask me how I burned $12 on an infinite retry loop at 1:30 AM.
+**5/** Tip 3: Set `temperature=0`. You want absolute precision when your LLM is mapping parameters to execution code.
 
-**6/** Build simple tools, give the model execution access, and step back. Code snippet above.
+**6/** Full code setup takes less than 20 lines. Give it a shot and stop parsing JSON out of raw text responses manually.
 
 ## LinkedIn version
 
-I went down a rabbit hole at 1 AM trying to build a simple task automation agent for CoderFact.
+It was 1:30 AM last night, and I was staring at a terminal traceback caused by a single missing quote.
 
-My first attempt was classic over-engineering: nested prompts, parsing raw JSON strings from the model, and writing custom retry logic when the output formatting broke. It was brittle, slow, and hard to debug.
+I was trying to build a simple Python script to let an LLM run local queries. My naive approach was what most devs do first: write a massive system prompt telling the model to return `{"tool": "name", "args": {...}}`, and then use custom regex to grab the output.
 
-The breakthrough came when I stopped treating the LLM as a text completion engine and started treating it as a Python code generator with access to explicit functions.
+It broke constantly. The model would randomly wrap the JSON in markdown code blocks, omit keys, or add conversational filler before the output.
 
-By using lightweight execution runtimes like HuggingFace's `smolagents`, you bypass the JSON parsing step entirely. You define a standard Python function with a docstring, mark it with `@tool`, and pass it to the agent. The model writes Python code to call your function, executes it in a sandboxed runtime, and uses the result to finish the task.
+The fix was throwing away the custom parsers and switching to native function calling with Pydantic schemas. When you expose actual typed functions directly to the API using modern framework bindings, the model stops trying to text-generate code and starts acting like an explicit executor.
 
-If you're building your first agent this week, keep it minimal. Cap your steps, enforce type hints, and let the model write code instead of unstructured text.
+If you are still writing manual parsing logic for your Python scripts, switch to native tool binding—it will save your sanity and your sleep schedule.
 
-python #ai #softwareengineering #webdevelopment #automation
+python
+ai
+automation
+softwareengineering
+developer
 
-_Tags: python, aiagents, developer, automation_
+_Tags: python, aiagents, langchain, backend_
 
 ---
 *By Suman Giri — built with the CoderFact engine.*
