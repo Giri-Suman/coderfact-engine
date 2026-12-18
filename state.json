@@ -1,14 +1,11 @@
 {
   "topics": [
-    "TypeScript AI Agent: I Built an Autonomous Loop in 85 Lines of Code",
-    "Cursor Vibe Coding: I Built an AI Video Generator in One Afternoon",
-    "Automated Pricing Engine: How I Built a Python Repricer in 95 Lines"
+    "Agentic Skills Python: How I Built a 75-Line Workflow Engine With Code",
+    "Accessible AI Design: How I Built a Voice UX for an 80-Year-Old User",
+    "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW"
   ],
-  "date": "December 17, 2026",
+  "date": "December 18, 2026",
   "title_history": [
-    "Rust Pandoc alternative: The 9MB tool that cut my PDF builds 15x",
-    "Vibe coding tips: Cursor wrote 2019 JS until I injected Web APIs",
-    "Python multi agent framework: I built one in 85 lines with code",
     "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
     "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
     "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)",
@@ -35,103 +32,111 @@
     "Floor Plans as Code: My Python Script Generates SVGs Instantly",
     "TypeScript AI Agent: I Built an Autonomous Loop in 85 Lines of Code",
     "Cursor Vibe Coding: I Built an AI Video Generator in One Afternoon",
-    "Automated Pricing Engine: How I Built a Python Repricer in 95 Lines"
+    "Automated Pricing Engine: How I Built a Python Repricer in 95 Lines",
+    "Agentic Skills Python: How I Built a 75-Line Workflow Engine With Code",
+    "Accessible AI Design: How I Built a Voice UX for an 80-Year-Old User",
+    "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Building an autonomous software agent loop using Mastra TypeScript workflows",
+      "topic": "I built an agentic skill framework using Matt Pocock's `.agents` pattern in 75 lines of Python",
       "category": "C",
       "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 89,
-      "analysis": "TypeScript agent frameworks are exploding as full-stack engineers move away from heavy Python setups for production apps. The Show HN launch of Mastra Factory generated 160 points and 45 comments, confirming intense developer interest in deterministic agent orchestration. While most agent posts present high-level theoretical loops, showing a lightweight, production-grade TypeScript subagent system with runnable code delivers immediate viral bookmark value.",
+      "virality_score": 93,
+      "analysis": "Agentic skill frameworks are exploding right now on GitHub with repositories like mattpocock/skills (350k+ stars/activity) leading the 2026 AI developer workflow shift. Developers are tired of abstract LLM frameworks and want lightweight, file-based agent skills they can inject directly into Cursor or LLM execution loops. Showing a clean, 75-line Python engine that dynamically parses and runs executable `.agents` skills bridges high-signal open-source trends with copy-pasteable execution.",
       "cross_source_signals": [
-        "Hacker News Show HN: Mastra Factory software factory launch (160 points, 45 comments)",
-        "GitHub: TypeScript agent frameworks surging among frontend/full-stack devs",
-        "Developer community demand: migrating AI agents from Python prototypes to Node.js backends"
+        "GitHub: mattpocock/skills (351,287 points/stars)",
+        "GitHub: obra/superpowers agentic skills framework",
+        "Hacker News: Show HN: An agent skill that optimizes code with falsifiable hypotheses"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "Cut operational costs by replacing expensive SaaS prompt chaining with local, deterministic TypeScript agent loops.",
-      "story_angle": "Tired of dealing with brittle Python microservices just to run an LLM workflow, I built an end-to-end task runner directly in TypeScript using Mastra in 85 lines.",
-      "suman_angle": "TypeScript AI Workflows: How I Built an Autonomous Task Agent in 85 Lines of Code",
+      "money_angle": "",
+      "story_angle": "I was tired of bloated agent frameworks breaking on minor dependency updates, so I reversed Matt Pocock's agent skill format into a clean 75-line script.",
+      "suman_angle": "Agentic Skills Engine: How I Built a 75-Line Python Runner for `.agents` Workflows",
       "target_keywords": [
-        "typescript ai agent",
-        "mastra framework tutorial",
-        "multi agent typescript",
-        "autonomous ai workflow nodejs"
+        "agentic skills python",
+        "matt pocock skills agents",
+        "build custom ai agent skills",
+        "python llm skill execution"
       ],
-      "competing_articles": "Existing Mastra posts focus on corporate boilerplate; this guide provides a clean, minimal 85-line executable agent with strict schema validation.",
+      "competing_articles": "Existing agent articles focus on LangChain or heavy abstractions; Suman gives a lightweight, zero-dependency skill-runner inspired by trending 2026 GitHub repositories.",
       "real_story_evidence": [
+        {
+          "source": "GitHub",
+          "title": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory.",
+          "url": "https://github.com/mattpocock/skills",
+          "what_to_cite": "Reference how the `.agents` file structure standardizes actionable prompts into re-usable engineer skills."
+        },
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-          "url": "https://news.ycombinator.com/item?id=50548660",
-          "what_to_cite": "Reference how the Mastra creators proved TypeScript-first agent architectures solve tooling fragmentation across web backends."
+          "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+          "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+          "what_to_cite": "Cite how falsifiable hypothesis testing is becoming a core structured skill pattern for developer agents."
         }
       ]
     },
     {
-      "topic": "Vibe coding a multimodal AI video montage tool in an afternoon using Hyperframes and Cursor",
-      "category": "B",
-      "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 87,
-      "analysis": "HeyGen's open-source release of Hyperframes ranked high across GitHub and dev signals with over 109k engagement impressions. Developers want to harness browser-native video rendering pipelines with AI code gen rather than wrestling with complex FFmpeg command lines. Walking through a fast-paced vibe-coding session that assembles an automated clip editor bridges the trending 2026 AI dev loop with high-utility visual output.",
+      "topic": "How I built an 80-year-old user friendly AI interface using modern web tech and low-latency audio",
+      "category": "A",
+      "category_name": "Developer Success Story",
+      "virality_score": 91,
+      "analysis": "Human-centric AI applications designed for non-tech seniors are capturing high viral empathy and engagement across tech forums. This topic taps into the viral HN post of an 80-year-old building a wisdom playground, offering a fresh UX engineering angle on designing AI tools for older generations. Medium audiences favor heartwarming, practical builder journeys that combine complex LLM streaming with simple, accessible UI design.",
       "cross_source_signals": [
-        "GitHub: heygen-com/hyperframes trending rapidly with 109k+ engagement units",
-        "Hacker News: discussions around client-side and open-source video generative workflows",
-        "Search demand: high query volume for 'cursor ai video editor script'"
-      ],
-      "developer_pain": "high",
-      "freshness": "breaking",
-      "money_angle": "Automates short-form marketing clip creation, saving hundreds of dollars monthly on video editing SaaS subscriptions.",
-      "story_angle": "I wanted to automate highlight reel creation without touching Premier or dealing with FFmpeg syntax, so I vibe-coded an interactive canvas video generator in 3 hours.",
-      "suman_angle": "Vibe Coding With Cursor: How I Built an AI Video Generator in an Afternoon",
-      "target_keywords": [
-        "hyperframes tutorial",
-        "cursor vibe coding",
-        "ai video editor open source",
-        "programmatic video typescript"
-      ],
-      "competing_articles": "Most AI video articles talk about proprietary closed APIs, whereas this article provides an open-source, hands-on TypeScript implementation.",
-      "real_story_evidence": [
-        {
-          "source": "GitHub Trending",
-          "title": "heygen-com/hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "what_to_cite": "Cite Hyperframes as the open-source TypeScript video engine enabling browser-based programmatic video composition without FFmpeg bloat."
-        }
-      ]
-    },
-    {
-      "topic": "Building an automated dynamic pricing engine for e-commerce using serverless real-time math",
-      "category": "D",
-      "category_name": "AI Automation Across Domains",
-      "virality_score": 84,
-      "analysis": "Developers consistently seek practical automations that interface directly with commercial revenue models rather than generic chatbots. Inspired by Minhanhday's physics-driven server-side prediction market architecture, this topic demonstrates how to automate continuous inventory repricing based on live stock velocity. It satisfies Category D by linking backend engineering to e-commerce operations, a major driver of clap and share metrics on Medium.",
-      "cross_source_signals": [
-        "Hacker News Show HN: bouncemarket prediction market engine (434 points, 150 comments)",
-        "Medium Tech Trends: business-domain automations heavily outperform abstract coding theory",
-        "E-commerce engineering trends: shifting from static rules to algorithmic inventory recalculations"
+        "Hacker News: Show HN: I'm 80 and built a wisdom playground with AI (488 points, 146 comments)",
+        "Dev.to: Nobody Talks About the Boring Parts of Being a Developer"
       ],
       "developer_pain": "medium",
-      "freshness": "rising",
-      "money_angle": "Maximizes store profit margins by automatically calculating optimal spot prices based on inventory depletion rates.",
-      "story_angle": "Watching a friend lose margins during flash sales on Shopify convinced me to build a lightweight event-driven repricing engine in Python.",
-      "suman_angle": "E-Commerce AI Automation: How I Built a Dynamic Repricing Engine in 95 Lines of Python",
+      "freshness": "fresh",
+      "money_angle": "",
+      "story_angle": "Inspired by an 80-year-old HN creator building a 'wisdom playground', I redesigned my AI voice app UX specifically for senior accessibility and stripped 80% of unnecessary UI complexity.",
+      "suman_angle": "AI for Seniors: How I Rebuilt My App's UX for Accessibility (And What I Learned)",
       "target_keywords": [
-        "ecommerce dynamic pricing python",
-        "inventory automation script",
-        "automated pricing engine",
-        "serverless business automation"
+        "accessible ai design",
+        "building ai apps for seniors",
+        "voice interface ux design",
+        "react simplified web app UI"
       ],
-      "competing_articles": "Most dynamic pricing articles are academic data science dissertations; this is an actionable, lightweight operational script ready to deploy.",
+      "competing_articles": "Most AI UX guides target power-user developer dashboards; Suman presents an actionable breakdown of stripping away complex developer UI to build intuitive voice/text experiences for non-technical seniors.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-          "url": "https://bouncemarket.minhanhday.com/",
-          "what_to_cite": "Cite how server-side real-time state simulation handles thousands of concurrent event checks with minimal latency."
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://wisdomtable.ai/",
+          "what_to_cite": "Reference the author's background moving from traditional publishing to creating AI-assisted wisdom interfaces for non-tech users."
+        }
+      ]
+    },
+    {
+      "topic": "Why I stopped using Pgvector for production vectors and switched to SQLite + HNSW",
+      "category": "G",
+      "category_name": "Software Architecture Insight",
+      "virality_score": 89,
+      "analysis": "Production database trade-offs regarding vector search are a prime developer pain point as companies scale AI features past initial prototypes. The HN thread 'Pgvector in Production: What Nobody Tells You' highlights widespread dev friction around memory overhead, index build locks, and RAM bloat. Providing a clear architectural comparison and code benchmarks gives devs high-value decision criteria for their technical stack.",
+      "cross_source_signals": [
+        "Hacker News: Pgvector in Production: What Nobody Tells You",
+        "Hacker News: Mistral 5 Nano and Flash",
+        "GitHub: misa77 fast decompression benchmark trends"
+      ],
+      "developer_pain": "high",
+      "freshness": "fresh",
+      "money_angle": "Cut cloud vector database instance costs by 65%",
+      "story_angle": "Our Postgres instance crashed during an index rebuild at 500k vectors, forcing me to re-evaluate Pgvector vs lightweight embedded vector options in production.",
+      "suman_angle": "Pgvector in Production: 3 Hard Lessons We Learned Before Downsizing Our DB",
+      "target_keywords": [
+        "pgvector production issues",
+        "sqlite vector search python",
+        "vector database architecture",
+        "hnsw index postgres optimization"
+      ],
+      "competing_articles": "Standard posts recommend Pgvector without showing production failure modes; Suman exposes real RAM spikes, indexing lock issues, and practical alternatives.",
+      "real_story_evidence": [
+        {
+          "source": "Hacker News",
+          "title": "Pgvector in Production: What Nobody Tells You",
+          "url": "https://xahidex.com/blog/pgvector-in-production",
+          "what_to_cite": "Cite the unexpected memory consumption and index maintenance costs when scaling past initial vector benchmarks in production."
         }
       ]
     }
@@ -141,7 +146,7 @@
       "source": "show_hn",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "signal": "272 points \u00b7 60 comments",
+      "signal": "488 points \u00b7 146 comments",
       "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not "
     },
     {
@@ -155,7 +160,7 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "554 points \u00b7 115 comments",
+      "signal": "554 points \u00b7 114 comments",
       "snippet": ""
     },
     {
@@ -218,15 +223,8 @@
       "source": "show_hn",
       "title": "Show HN: Fuck_data_brokers.py",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "signal": "262 points \u00b7 60 comments",
+      "signal": "262 points \u00b7 59 comments",
       "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "signal": "229 points \u00b7 28 comments",
-      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
     },
     {
       "source": "show_hn",
@@ -234,6 +232,13 @@
       "url": "https://exitpath-ruddy.vercel.app/",
       "signal": "253 points \u00b7 94 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "signal": "231 points \u00b7 28 comments",
+      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
     },
     {
       "source": "show_hn",
@@ -251,9 +256,9 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "signal": "199 points \u00b7 59 comments",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "signal": "236 points \u00b7 145 comments",
       "snippet": ""
     },
     {
@@ -265,17 +270,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "signal": "236 points \u00b7 144 comments",
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "signal": "200 points \u00b7 59 comments",
       "snippet": ""
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Tinnitus frequency finder and audio notch tool",
-      "url": "https://trynotched.com/find",
-      "signal": "237 points \u00b7 145 comments",
-      "snippet": "I've had tinnitus for about a year and a half. There's no cure, so I'm trying anything that looks promising. One idea people are researching is listening to sound with a notch cut out right at your ti"
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "signal": "216 points \u00b7 82 comments",
+      "snippet": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr"
     }
   ]
 }
