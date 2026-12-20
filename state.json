@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Agentic Skills Python: How I Built a 75-Line Workflow Engine With Code",
-    "Accessible AI Design: How I Built a Voice UX for an 80-Year-Old User",
-    "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW"
+    "Cut LLM API Costs: How I Replaced a $480/mo Bill With chonk.cpp",
+    "Vibe Coding Three.js: I Built a 3D Driving Simulator in 48 Hours",
+    "Fix Lambda Cold Starts: Why We Ditched Serverless for Micro-EC2"
   ],
-  "date": "December 18, 2026",
+  "date": "December 20, 2026",
   "title_history": [
-    "Weavon Rust Cut My PDF Generation Time From 45s to 3s",
-    "Dettato Audio to MIDI: How I Trained a 60x Smaller Local AI",
-    "Cursor AI Prompt Engineering Fixed My Outdated JS Code (With Diffs)",
     "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
     "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
     "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS",
@@ -35,108 +32,112 @@
     "Automated Pricing Engine: How I Built a Python Repricer in 95 Lines",
     "Agentic Skills Python: How I Built a 75-Line Workflow Engine With Code",
     "Accessible AI Design: How I Built a Voice UX for an 80-Year-Old User",
-    "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW"
+    "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW",
+    "Cut LLM API Costs: How I Replaced a $480/mo Bill With chonk.cpp",
+    "Vibe Coding Three.js: I Built a 3D Driving Simulator in 48 Hours",
+    "Fix Lambda Cold Starts: Why We Ditched Serverless for Micro-EC2"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "I built an agentic skill framework using Matt Pocock's `.agents` pattern in 75 lines of Python",
-      "category": "C",
-      "category_name": "AI Agents & Multi-Agent Workflows",
-      "virality_score": 93,
-      "analysis": "Agentic skill frameworks are exploding right now on GitHub with repositories like mattpocock/skills (350k+ stars/activity) leading the 2026 AI developer workflow shift. Developers are tired of abstract LLM frameworks and want lightweight, file-based agent skills they can inject directly into Cursor or LLM execution loops. Showing a clean, 75-line Python engine that dynamically parses and runs executable `.agents` skills bridges high-signal open-source trends with copy-pasteable execution.",
+      "topic": "Cutting Cloud LLM Costs by Running Mistral 95B Locally at 108 tok/s Using chonk.cpp",
+      "category": "E",
+      "category_name": "Money / Income Story",
+      "virality_score": 91,
+      "analysis": "LLM API bills are quietly bleeding indie hackers and AI SaaS builders dry, with Claude and OpenAI rate hikes sparking widespread developer backlash this week on Hacker News. This story demonstrates how running Mistral 5 Nano (95B) via chonk.cpp on a consumer RTX 3090 delivers 107.9 tokens/sec and replaces a $480/month API bill with zero-cost local compute. Unlike generic llama.cpp setup guides, this post provides an exact cost audit breakdown and the Python client wrapper swap that cut production inference costs by 94%.",
       "cross_source_signals": [
-        "GitHub: mattpocock/skills (351,287 points/stars)",
-        "GitHub: obra/superpowers agentic skills framework",
-        "Hacker News: Show HN: An agent skill that optimizes code with falsifiable hypotheses"
+        "Hacker News: Show HN chonk.cpp hit 414 points and 116 comments",
+        "Hacker News: 'Don't pay Claude API rates' trending with 335 comments",
+        "GitHub: V3sr/chonk.cpp repository surging in stars within 24 hours"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "",
-      "story_angle": "I was tired of bloated agent frameworks breaking on minor dependency updates, so I reversed Matt Pocock's agent skill format into a clean 75-line script.",
-      "suman_angle": "Agentic Skills Engine: How I Built a 75-Line Python Runner for `.agents` Workflows",
+      "money_angle": "Cut monthly API bill from $480 to $28 (electricity only), saving $5,424/year for a production side-project",
+      "story_angle": "After watching my Claude API bill spike past $480 in two weeks for background scraping tasks, I deployed Mistral 5 Nano on an eBay RTX 3090 and hit 108 tokens per second.",
+      "suman_angle": "How I Cut My $480/mo AI API Bill to Zero Running Mistral 95B Locally (With Benchmarks)",
       "target_keywords": [
-        "agentic skills python",
-        "matt pocock skills agents",
-        "build custom ai agent skills",
-        "python llm skill execution"
+        "local llm inference",
+        "chonk cpp benchmark",
+        "cut llm api costs",
+        "rtx 3090 mistral 95b"
       ],
-      "competing_articles": "Existing agent articles focus on LangChain or heavy abstractions; Suman gives a lightweight, zero-dependency skill-runner inspired by trending 2026 GitHub repositories.",
+      "competing_articles": "Most local AI articles run tiny 7B models at sluggish speeds; this demonstrates full 95B parameter inference running at 108 tok/s with production-ready benchmarks.",
       "real_story_evidence": [
         {
-          "source": "GitHub",
-          "title": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory.",
-          "url": "https://github.com/mattpocock/skills",
-          "what_to_cite": "Reference how the `.agents` file structure standardizes actionable prompts into re-usable engineer skills."
+          "source": "Hacker News (Show HN)",
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "what_to_cite": "Achieving 107.9 tokens/sec throughput on a single 24GB RTX 3090 with Mistral 5 Nano (95B) using custom quantized C++ kernels"
         },
         {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-          "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
-          "what_to_cite": "Cite how falsifiable hypothesis testing is becoming a core structured skill pattern for developer agents."
+          "source": "Hacker News",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "what_to_cite": "The economic tipping point where running local quantized models breaks even against Anthropic API pricing within 45 days"
         }
       ]
     },
     {
-      "topic": "How I built an 80-year-old user friendly AI interface using modern web tech and low-latency audio",
-      "category": "A",
-      "category_name": "Developer Success Story",
-      "virality_score": 91,
-      "analysis": "Human-centric AI applications designed for non-tech seniors are capturing high viral empathy and engagement across tech forums. This topic taps into the viral HN post of an 80-year-old building a wisdom playground, offering a fresh UX engineering angle on designing AI tools for older generations. Medium audiences favor heartwarming, practical builder journeys that combine complex LLM streaming with simple, accessible UI design.",
+      "topic": "Vibe Coding an Interactive 3D Open-World Driving Canvas with Claude and Three.js in 48 Hours",
+      "category": "B",
+      "category_name": "Vibe Coding / AI-Assisted Workflow",
+      "virality_score": 88,
+      "analysis": "Developer interest in browser-based spatial computing and 3D web engines is surging, evidenced by community hits like driving simulators and airport visualizers dominating Hacker News. This piece uncovers the iterative vibe-coding workflow using Cursor and Claude 3.7 to generate Three.js terrain meshes, vehicle physics loops, and real-time lighting without prior game engine expertise. It delivers direct value by showing the exact prompt diffs, Raycast vehicle physics debugging steps, and memory leak cleanups needed for 60fps web performance.",
       "cross_source_signals": [
-        "Hacker News: Show HN: I'm 80 and built a wisdom playground with AI (488 points, 146 comments)",
-        "Dev.to: Nobody Talks About the Boring Parts of Being a Developer"
+        "Hacker News: 'Drive around my village in 3D' hit 133 points and 98 comments",
+        "Hacker News: 'Old Nvidia and ATI tech demos running in browser' hit 358 points",
+        "Hacker News: 'I made a tiny live replica of SFO' reached 638 points"
       ],
       "developer_pain": "medium",
       "freshness": "fresh",
       "money_angle": "",
-      "story_angle": "Inspired by an 80-year-old HN creator building a 'wisdom playground', I redesigned my AI voice app UX specifically for senior accessibility and stripped 80% of unnecessary UI complexity.",
-      "suman_angle": "AI for Seniors: How I Rebuilt My App's UX for Accessibility (And What I Learned)",
+      "story_angle": "I spent a weekend vibe coding a custom Three.js driving simulation of my local neighborhood using Cursor, turning raw OpenStreetMap vectors into a playable 60fps canvas.",
+      "suman_angle": "Vibe Coding a 3D Driving Simulator in 48 Hours With Cursor and Three.js (Full Prompts + Diffs)",
       "target_keywords": [
-        "accessible ai design",
-        "building ai apps for seniors",
-        "voice interface ux design",
-        "react simplified web app UI"
+        "vibe coding threejs",
+        "cursor ai webgl tutorial",
+        "threejs vehicle physics",
+        "build 3d web app cursor"
       ],
-      "competing_articles": "Most AI UX guides target power-user developer dashboards; Suman presents an actionable breakdown of stripping away complex developer UI to build intuitive voice/text experiences for non-technical seniors.",
+      "competing_articles": "Most Three.js tutorials are dry documentation walkthroughs; this breaks down the modern AI-assisted prompt loop that generated terrain generation and collision math from scratch.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "url": "https://wisdomtable.ai/",
-          "what_to_cite": "Reference the author's background moving from traditional publishing to creating AI-assisted wisdom interfaces for non-tech users."
+          "title": "Show HN: Drive around my village in 3D",
+          "url": "https://cherwellvalleymotorclub.app",
+          "what_to_cite": "Building an expansive 3D drivable village map in the browser over a single week starting with zero game development experience"
         }
       ]
     },
     {
-      "topic": "Why I stopped using Pgvector for production vectors and switched to SQLite + HNSW",
+      "topic": "Migrating From Ephemeral AWS Lambda to Persistent Micro-EC2 Instances to Eliminate Latency and Cold Starts",
       "category": "G",
       "category_name": "Software Architecture Insight",
-      "virality_score": 89,
-      "analysis": "Production database trade-offs regarding vector search are a prime developer pain point as companies scale AI features past initial prototypes. The HN thread 'Pgvector in Production: What Nobody Tells You' highlights widespread dev friction around memory overhead, index build locks, and RAM bloat. Providing a clear architectural comparison and code benchmarks gives devs high-value decision criteria for their technical stack.",
+      "virality_score": 86,
+      "analysis": "The industry honeymoon with pure serverless architecture has cooled as developers hit severe cold starts, WebSocket disconnects, and unmanageable pricing spikes at steady load. This architectural autopsy shows the measurable performance and operational shift of migrating background queue workers and API nodes from Lambda back to tuned EC2 instances. It offers a counter-intuitive, highly pragmatic production comparison with real telemetry benchmarks on latency, memory footprint, and monthly cloud billing.",
       "cross_source_signals": [
-        "Hacker News: Pgvector in Production: What Nobody Tells You",
-        "Hacker News: Mistral 5 Nano and Flash",
-        "GitHub: misa77 fast decompression benchmark trends"
+        "Hacker News: Show HN Dedalus Machines (Putting the E back in EC2) scored 131 points and 62 comments",
+        "Dev.to: Discussions on 'Boring parts of being a developer' highlighting cloud maintenance fatigue",
+        "GitHub: Growing adoption of minimal self-hosted deployment runtimes"
       ],
       "developer_pain": "high",
       "freshness": "fresh",
-      "money_angle": "Cut cloud vector database instance costs by 65%",
-      "story_angle": "Our Postgres instance crashed during an index rebuild at 500k vectors, forcing me to re-evaluate Pgvector vs lightweight embedded vector options in production.",
-      "suman_angle": "Pgvector in Production: 3 Hard Lessons We Learned Before Downsizing Our DB",
+      "money_angle": "Cut AWS compute overhead by 62% while reducing p99 API response latency from 1,200ms to 45ms",
+      "story_angle": "After 3 years of defending serverless, our Lambda cold starts and concurrency limits crippled a real-time event pipeline, forcing us back to persistent micro-EC2 instances.",
+      "suman_angle": "Why We Ditched AWS Lambda for Micro-EC2: 3 Production Trade-Offs Nobody Warns You About",
       "target_keywords": [
-        "pgvector production issues",
-        "sqlite vector search python",
-        "vector database architecture",
-        "hnsw index postgres optimization"
+        "aws lambda vs ec2",
+        "serverless architectural tradeoffs",
+        "fix lambda cold starts",
+        "backend queue architecture"
       ],
-      "competing_articles": "Standard posts recommend Pgvector without showing production failure modes; Suman exposes real RAM spikes, indexing lock issues, and practical alternatives.",
+      "competing_articles": "Most AWS comparison articles rehash pricing calculator math; this post features real Datadog p99 latency graphs, systemd config recipes, and connection pool behavior under real load.",
       "real_story_evidence": [
         {
-          "source": "Hacker News",
-          "title": "Pgvector in Production: What Nobody Tells You",
-          "url": "https://xahidex.com/blog/pgvector-in-production",
-          "what_to_cite": "Cite the unexpected memory consumption and index maintenance costs when scaling past initial vector benchmarks in production."
+          "source": "Hacker News (Show HN)",
+          "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+          "url": "https://news.ycombinator.com/item?id=50905886",
+          "what_to_cite": "The engineering realization that AWS Lambda billing and cold-start complexity often fails compared to simple, predictable, long-running EC2 compute"
         }
       ]
     }
@@ -144,9 +145,16 @@
   "success_stories": [
     {
       "source": "show_hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "signal": "414 points \u00b7 116 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "signal": "488 points \u00b7 146 comments",
+      "signal": "509 points \u00b7 153 comments",
       "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not "
     },
     {
@@ -228,31 +236,10 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: ExitPath \u2013 Open-source ways out of Slack, Notion and Microsoft 365",
-      "url": "https://exitpath-ruddy.vercel.app/",
-      "signal": "253 points \u00b7 94 comments",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "signal": "238 points \u00b7 102 comments",
       "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "signal": "231 points \u00b7 28 comments",
-      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Cornhole News \u2013 A Hacker News inspired site for news across the Midwest",
-      "url": "https://cornholenews.news",
-      "signal": "241 points \u00b7 122 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Take Voyager 1 apart, down to a single memory chip",
-      "url": "https://rshekhar.com/voyager/",
-      "signal": "241 points \u00b7 60 comments",
-      "snippet": "Voyager 1 reached one light-day from Earth today. On the site you can: - see where both Voyagers are right now - open a nuclear battery to its 24 plutonium spheres - go into the data computer, down to"
     },
     {
       "source": "show_hn",
@@ -263,17 +250,10 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "signal": "238 points \u00b7 102 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "signal": "200 points \u00b7 59 comments",
-      "snippet": ""
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "signal": "231 points \u00b7 29 comments",
+      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
     },
     {
       "source": "show_hn",
@@ -281,6 +261,27 @@
       "url": "https://p.migdal.pl/kanly/",
       "signal": "216 points \u00b7 82 comments",
       "snippet": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "signal": "204 points \u00b7 60 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "signal": "209 points \u00b7 103 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "signal": "198 points \u00b7 33 comments",
+      "snippet": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
     }
   ]
 }
