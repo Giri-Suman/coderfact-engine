@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Cut LLM API Costs: How I Replaced a $480/mo Bill With chonk.cpp",
-    "Vibe Coding Three.js: I Built a 3D Driving Simulator in 48 Hours",
-    "Fix Lambda Cold Starts: Why We Ditched Serverless for Micro-EC2"
+    "Rust Pandoc Replacement: How I Rendered PDFs 35x Faster Without LaTeX",
+    "PDF to Markdown for LLMs: I Built a 90-Line Python Pipeline With MinerU",
+    "Build Financial APIs for Free: How I Monetized EU Stock Data in Node.js"
   ],
-  "date": "December 20, 2026",
+  "date": "December 27, 2026",
   "title_history": [
-    "Expired Domain Security: How I Safely Bought a Dead Microsoft URL",
-    "Multi Agent Swarm TypeScript: How I Built One in 90 Lines of Code",
-    "Hardware Subscription Bypass: How I Replaced a $150/mo App in JS",
     "WorldMonitor MCP: How I Built a Dashboard in 90 Lines of TypeScript",
     "Olo Desktop Linux: Why I Replaced My Tiling Window Manager (With Configs)",
     "Hardware Subscription Bypass: How I Built a Free App for My $300 Device",
@@ -35,109 +32,93 @@
     "Pgvector Production Issues: Why We Replaced PostgreSQL With SQLite + HNSW",
     "Cut LLM API Costs: How I Replaced a $480/mo Bill With chonk.cpp",
     "Vibe Coding Three.js: I Built a 3D Driving Simulator in 48 Hours",
-    "Fix Lambda Cold Starts: Why We Ditched Serverless for Micro-EC2"
+    "Fix Lambda Cold Starts: Why We Ditched Serverless for Micro-EC2",
+    "Rust Pandoc Replacement: How I Rendered PDFs 35x Faster Without LaTeX",
+    "PDF to Markdown for LLMs: I Built a 90-Line Python Pipeline With MinerU",
+    "Build Financial APIs for Free: How I Monetized EU Stock Data in Node.js"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Cutting Cloud LLM Costs by Running Mistral 95B Locally at 108 tok/s Using chonk.cpp",
-      "category": "E",
-      "category_name": "Money / Income Story",
-      "virality_score": 91,
-      "analysis": "LLM API bills are quietly bleeding indie hackers and AI SaaS builders dry, with Claude and OpenAI rate hikes sparking widespread developer backlash this week on Hacker News. This story demonstrates how running Mistral 5 Nano (95B) via chonk.cpp on a consumer RTX 3090 delivers 107.9 tokens/sec and replaces a $480/month API bill with zero-cost local compute. Unlike generic llama.cpp setup guides, this post provides an exact cost audit breakdown and the Python client wrapper swap that cut production inference costs by 94%.",
+      "topic": "I replaced Pandoc with Rust (Weavon) and rendered PDFs 30x faster without LaTeX",
+      "category": "G",
+      "category_name": "Software Architecture Insight",
+      "virality_score": 92,
+      "analysis": "Replacing bulky Haskell binaries with lightweight Rust alternatives is a massive architectural trend in 2026. Medium readers are obsessed with performance optimization stories that replace 200MB dependencies with 9MB binaries. This bridges CLI tooling, document processing, and system performance without repeating recent topics.",
       "cross_source_signals": [
-        "Hacker News: Show HN chonk.cpp hit 414 points and 116 comments",
-        "Hacker News: 'Don't pay Claude API rates' trending with 335 comments",
-        "GitHub: V3sr/chonk.cpp repository surging in stars within 24 hours"
+        "Hacker News: 'Weavon, 99.93% Pandoc in 9.3 MB of Rust' (351 points)",
+        "GitHub: weavon/weavon trending"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
-      "money_angle": "Cut monthly API bill from $480 to $28 (electricity only), saving $5,424/year for a production side-project",
-      "story_angle": "After watching my Claude API bill spike past $480 in two weeks for background scraping tasks, I deployed Mistral 5 Nano on an eBay RTX 3090 and hit 108 tokens per second.",
-      "suman_angle": "How I Cut My $480/mo AI API Bill to Zero Running Mistral 95B Locally (With Benchmarks)",
+      "money_angle": "Cut CI/CD pipeline PDF rendering costs by eliminating heavy Docker image builds",
+      "story_angle": "I was tired of waiting 45 seconds for LaTeX and Pandoc to compile document pipelines in CI, so I swapped the backend for a 9MB Rust binary.",
+      "suman_angle": "Pandoc to Weavon Migration: How I Made Document Rendering 35x Faster in Node.js & Python",
       "target_keywords": [
-        "local llm inference",
-        "chonk cpp benchmark",
-        "cut llm api costs",
-        "rtx 3090 mistral 95b"
+        "rust pandoc replacement",
+        "fast pdf generation rust",
+        "pdf without tex python"
       ],
-      "competing_articles": "Most local AI articles run tiny 7B models at sluggish speeds; this demonstrates full 95B parameter inference running at 108 tok/s with production-ready benchmarks.",
+      "competing_articles": "Most document automation posts recommend headless Chrome or massive LaTeX installs; Suman shows lightweight CLI architecture.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://github.com/V3sr/chonk.cpp",
-          "what_to_cite": "Achieving 107.9 tokens/sec throughput on a single 24GB RTX 3090 with Mistral 5 Nano (95B) using custom quantized C++ kernels"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Don't pay Claude API rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "what_to_cite": "The economic tipping point where running local quantized models breaks even against Anthropic API pricing within 45 days"
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "what_to_cite": "Pandoc ships as a 195 MB binary and requires heavy TeX tools; Weavon achieves 15-50x faster rendering in 9.3 MB."
         }
       ]
     },
     {
-      "topic": "Vibe Coding an Interactive 3D Open-World Driving Canvas with Claude and Three.js in 48 Hours",
-      "category": "B",
-      "category_name": "Vibe Coding / AI-Assisted Workflow",
-      "virality_score": 88,
-      "analysis": "Developer interest in browser-based spatial computing and 3D web engines is surging, evidenced by community hits like driving simulators and airport visualizers dominating Hacker News. This piece uncovers the iterative vibe-coding workflow using Cursor and Claude 3.7 to generate Three.js terrain meshes, vehicle physics loops, and real-time lighting without prior game engine expertise. It delivers direct value by showing the exact prompt diffs, Raycast vehicle physics debugging steps, and memory leak cleanups needed for 60fps web performance.",
+      "topic": "How I built an AI Document Parser pipeline using MinerU to turn raw PDFs into clean LLM Markdown",
+      "category": "D",
+      "category_name": "AI Automation Across Domains",
+      "virality_score": 89,
+      "analysis": "Unstructured data ingestion is the single biggest bottleneck for real-world business AI automation right now. Showing a concrete Python workflow that uses open-source MinerU to convert invoices, charts, and complex PDFs into LLM-ready markdown bridges tech into direct business value. Fulfills the AI/Automation category cluster constraint.",
       "cross_source_signals": [
-        "Hacker News: 'Drive around my village in 3D' hit 133 points and 98 comments",
-        "Hacker News: 'Old Nvidia and ATI tech demos running in browser' hit 358 points",
-        "Hacker News: 'I made a tiny live replica of SFO' reached 638 points"
-      ],
-      "developer_pain": "medium",
-      "freshness": "fresh",
-      "money_angle": "",
-      "story_angle": "I spent a weekend vibe coding a custom Three.js driving simulation of my local neighborhood using Cursor, turning raw OpenStreetMap vectors into a playable 60fps canvas.",
-      "suman_angle": "Vibe Coding a 3D Driving Simulator in 48 Hours With Cursor and Three.js (Full Prompts + Diffs)",
-      "target_keywords": [
-        "vibe coding threejs",
-        "cursor ai webgl tutorial",
-        "threejs vehicle physics",
-        "build 3d web app cursor"
-      ],
-      "competing_articles": "Most Three.js tutorials are dry documentation walkthroughs; this breaks down the modern AI-assisted prompt loop that generated terrain generation and collision math from scratch.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: Drive around my village in 3D",
-          "url": "https://cherwellvalleymotorclub.app",
-          "what_to_cite": "Building an expansive 3D drivable village map in the browser over a single week starting with zero game development experience"
-        }
-      ]
-    },
-    {
-      "topic": "Migrating From Ephemeral AWS Lambda to Persistent Micro-EC2 Instances to Eliminate Latency and Cold Starts",
-      "category": "G",
-      "category_name": "Software Architecture Insight",
-      "virality_score": 86,
-      "analysis": "The industry honeymoon with pure serverless architecture has cooled as developers hit severe cold starts, WebSocket disconnects, and unmanageable pricing spikes at steady load. This architectural autopsy shows the measurable performance and operational shift of migrating background queue workers and API nodes from Lambda back to tuned EC2 instances. It offers a counter-intuitive, highly pragmatic production comparison with real telemetry benchmarks on latency, memory footprint, and monthly cloud billing.",
-      "cross_source_signals": [
-        "Hacker News: Show HN Dedalus Machines (Putting the E back in EC2) scored 131 points and 62 comments",
-        "Dev.to: Discussions on 'Boring parts of being a developer' highlighting cloud maintenance fatigue",
-        "GitHub: Growing adoption of minimal self-hosted deployment runtimes"
+        "GitHub: opendatalab/MinerU (86,635 stars, massive spike)",
+        "Hacker News: OpenDataLab document parsing discussions"
       ],
       "developer_pain": "high",
       "freshness": "fresh",
-      "money_angle": "Cut AWS compute overhead by 62% while reducing p99 API response latency from 1,200ms to 45ms",
-      "story_angle": "After 3 years of defending serverless, our Lambda cold starts and concurrency limits crippled a real-time event pipeline, forcing us back to persistent micro-EC2 instances.",
-      "suman_angle": "Why We Ditched AWS Lambda for Micro-EC2: 3 Production Trade-Offs Nobody Warns You About",
+      "money_angle": "Saved $1,200/month on manual document extraction for client ops workflows",
+      "story_angle": "When a client asked me to process 500 complex PDF invoices with tables and figures into Claude, traditional parsers destroyed the formatting until I built a MinerU pipeline.",
+      "suman_angle": "Automated PDF Ingestion: How I Built a 90-Line Python Pipeline to Process Complex Documents for LLMs",
       "target_keywords": [
-        "aws lambda vs ec2",
-        "serverless architectural tradeoffs",
-        "fix lambda cold starts",
-        "backend queue architecture"
+        "pdf to markdown llm",
+        "mineru python tutorial",
+        "ai document parsing automation"
       ],
-      "competing_articles": "Most AWS comparison articles rehash pricing calculator math; this post features real Datadog p99 latency graphs, systemd config recipes, and connection pool behavior under real load.",
+      "competing_articles": "Most PDF automation guides rely on basic PyPDF or expensive proprietary SaaS APIs; Suman shows a high-accuracy open tool pipeline.",
+      "real_story_evidence": []
+    },
+    {
+      "topic": "How I monetized financial market data by building a free EU Stock Price API in Node.js",
+      "category": "E",
+      "category_name": "Money / Income Story",
+      "virality_score": 91,
+      "analysis": "Medium tech readers are hungry for real side-project income narratives rooted in regulatory opportunities like MiFID II. Citing real numbers and architectural choices around scraping/aggregating exchange data creates an authentic builder narrative. Fulfills Category E while keeping topics unique from recent history.",
+      "cross_source_signals": [
+        "Hacker News: 'Free EU stock prices API thanks to EU reg. MiFID II' (334 points)",
+        "GitHub: financial API scraping trends"
+      ],
+      "developer_pain": "medium",
+      "freshness": "fresh",
+      "money_angle": "Built a Freemium API generating side income by leveraging free regulatory data streams",
+      "story_angle": "I realized EU regulations forced stock exchanges to expose raw ticker data, so I built an API wrapper around it and launched a freemium developer service.",
+      "suman_angle": "Building a Stock API Side Business: How I Leveraged EU MiFID II Data for Free Node.js Endpoints",
+      "target_keywords": [
+        "build financial api python",
+        "free stock data api developer",
+        "monetize api side project"
+      ],
+      "competing_articles": "Most API tutorials build generic counter apps; Suman anchors this in real regulatory data leverage and actual dev monetization.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
-          "url": "https://news.ycombinator.com/item?id=50905886",
-          "what_to_cite": "The engineering realization that AWS Lambda billing and cold-start complexity often fails compared to simple, predictable, long-running EC2 compute"
+          "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+          "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+          "what_to_cite": "Leveraged EU regulatory framework (MiFID II) to aggregate free EU/UK market data into a developer API."
         }
       ]
     }
@@ -145,17 +126,10 @@
   "success_stories": [
     {
       "source": "show_hn",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "signal": "414 points \u00b7 116 comments",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "signal": "494 points \u00b7 246 comments",
       "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "signal": "509 points \u00b7 153 comments",
-      "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not "
     },
     {
       "source": "show_hn",
@@ -168,8 +142,29 @@
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
-      "signal": "554 points \u00b7 114 comments",
+      "signal": "555 points \u00b7 114 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "signal": "511 points \u00b7 169 comments",
+      "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not "
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "signal": "242 points \u00b7 65 comments",
+      "snippet": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "signal": "486 points \u00b7 216 comments",
+      "snippet": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w"
     },
     {
       "source": "show_hn",
@@ -180,24 +175,31 @@
     },
     {
       "source": "show_hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "signal": "425 points \u00b7 123 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "signal": "338 points \u00b7 109 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "signal": "305 points \u00b7 100 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "signal": "414 points \u00b7 114 comments",
+      "signal": "416 points \u00b7 114 comments",
       "snippet": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience."
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "signal": "363 points \u00b7 90 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "signal": "358 points \u00b7 80 comments",
-      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -208,10 +210,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "url": "http://themouseless.dev/vim/",
-      "signal": "315 points \u00b7 124 comments",
-      "snippet": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi"
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "signal": "334 points \u00b7 57 comments",
+      "snippet": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older M"
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "signal": "271 points \u00b7 150 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -229,9 +238,16 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "signal": "262 points \u00b7 59 comments",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "signal": "245 points \u00b7 56 comments",
+      "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "signal": "239 points \u00b7 145 comments",
       "snippet": ""
     },
     {
@@ -243,45 +259,10 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "signal": "236 points \u00b7 145 comments",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "signal": "234 points \u00b7 77 comments",
       "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "signal": "231 points \u00b7 29 comments",
-      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Learn Japanese kanji by understanding their parts",
-      "url": "https://p.migdal.pl/kanly/",
-      "signal": "216 points \u00b7 82 comments",
-      "snippet": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "signal": "204 points \u00b7 60 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "signal": "209 points \u00b7 103 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "signal": "198 points \u00b7 33 comments",
-      "snippet": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://su"
     }
   ]
 }
