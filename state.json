@@ -1,14 +1,11 @@
 {
   "topics": [
-    "Expired Domain Security: I Found a Microsoft URL on a $3 Shirt and Registered It",
-    "Pirate Context Protocol: Stop Over-Engineering MCP to Connect LLMs to Local Files",
-    "AI Sentiment Analysis Python: I Built a Competitor Tracker in 90 Lines (Zero API Bills)"
+    "I Built an Infinite Canvas Browser to Kill My 60-Tab Workspace",
+    "Stop Firecrawl Web Scraping Manually \u2014 This Python Script Ingests 500 Docs",
+    "The Fast PDF Generation Fix That Cut My Docker Image From 1.2 GB to 9 MB"
   ],
-  "date": "December 31, 2026",
+  "date": "January 02, 2027",
   "title_history": [
-    "Ponytail AI Agent Tutorial: I Built a Lazy Senior Dev in 80 Lines of Python",
-    "Realtime WebSocket Game Node.js: I Shipped a Prediction Market in 48 Hours",
-    "Cloudflare Security Audit Skill: Stop Scanning 500 APIs Manually With Python",
     "WebGL Flight Tracker Tutorial: I Built a Live Airport Radar in 48 Hours",
     "AI Agent Search Smuggling: How I Fixed Query Rigging in LangGraph",
     "MicroPython NFC Desktop Automation: I Built a Hardware Workspace Switcher",
@@ -35,108 +32,115 @@
     "Build Financial APIs for Free: How I Monetized EU Stock Data in Node.js",
     "Expired Domain Security: I Found a Microsoft URL on a $3 Shirt and Registered It",
     "Pirate Context Protocol: Stop Over-Engineering MCP to Connect LLMs to Local Files",
-    "AI Sentiment Analysis Python: I Built a Competitor Tracker in 90 Lines (Zero API Bills)"
+    "AI Sentiment Analysis Python: I Built a Competitor Tracker in 90 Lines (Zero API Bills)",
+    "I Built an Infinite Canvas Browser to Kill My 60-Tab Workspace",
+    "Stop Firecrawl Web Scraping Manually \u2014 This Python Script Ingests 500 Docs",
+    "The Fast PDF Generation Fix That Cut My Docker Image From 1.2 GB to 9 MB"
   ],
   "last_update_id": 70323306,
   "virality_data": [
     {
-      "topic": "Domain Hijacking on Abandoned Brand Merchandise: Exploiting Expired URLs Found in Thrift Stores",
+      "topic": "Building an Infinity-Canvas Research Browser with WebViews and Canvas API",
       "category": "A",
       "category_name": "Developer Success Story",
-      "virality_score": 93,
-      "analysis": "This viral case study dissects the security and OSINT implications of finding an active corporate campaign URL printed on a thrift store t-shirt and registering the lapsed domain. Developer security stories involving physical-to-digital attack surfaces routinely capture tens of thousands of claps on Medium due to the sheer novelty and relatable curiosity. Unlike generic domain-flipping guides, this provides an actionable audit script to scan corporate merchandise campaigns for dormant DNS records.",
-      "cross_source_signals": [
-        "Hacker News Show HN: 555 points and 114 comments (#3 ranked signal)",
-        "Infosec Twitter/X: Trending discussions on physical supply chain domain drops",
-        "GitHub: Automated expired domain monitors hitting trending repos"
-      ],
-      "developer_pain": "high",
-      "freshness": "breaking",
-      "money_angle": "Acquiring authoritative corporate backlinks for $12 registration fees instead of thousands in SEO outreach",
-      "story_angle": "I found a vintage corporate promotional shirt at a thrift store for $3, discovered the printed URL had expired, and pointed it to my own server before breakfast.",
-      "suman_angle": "I Found an Abandoned Microsoft URL on a $3 Shirt: Here Is What Happened When I Registered It",
-      "target_keywords": [
-        "expired domain security",
-        "domain hijacking audit python",
-        "subdomain takeover tutorial",
-        "osint domain monitoring"
-      ],
-      "competing_articles": "Most domain hijacking articles are abstract pentest checklists; this tells a tangible, photo-verified real-world adventure with defensive audit code.",
-      "real_story_evidence": [
-        {
-          "source": "Hacker News (Show HN)",
-          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-          "url": "https://defyallchallenges.com/",
-          "what_to_cite": "Purchased an old Microsoft 'Defy All Challenges' promo tee for $3, verified the domain was dropped, registered it via Namecheap, and safely redirected traffic."
-        }
-      ]
-    },
-    {
-      "topic": "Connecting Web LLMs Directly to Local Data via Pirate Context Protocol (PCP)",
-      "category": "B",
-      "category_name": "Vibe Coding / AI-Assisted Workflow",
       "virality_score": 89,
-      "analysis": "Developers are frustrated by heavy MCP client setups, local bridge servers, and proprietary plugins just to feed structured workspace data to hosted LLMs. The emergence of zero-dependency link-based context sharing solves an acute workflow friction point for Cursor and web LLM users. This article shows how to bypass cumbersome agent frameworks using simple bidirectional HTTP context pipes.",
+      "analysis": "Medium tech readers gravitate toward solo dev UI breakthroughs that challenge stale browser paradigms. With John's Canvas Browser trending on Hacker News (491 points, 217 comments), spatial tab management is a surging alternative to tab overload. This piece delivers the exact frontend architecture and spatial layout code that standard think-pieces avoid.",
       "cross_source_signals": [
-        "Hacker News Show HN: 198 points and active developer validation",
-        "GitHub: thom-heinrich/piratecontextprotocol gaining stars across agent tooling lists",
-        "Dev.to: Surging queries for lightweight Model Context Protocol alternatives"
+        "Hacker News: Show HN Canvas Browser hit 491 points and 217 comments",
+        "GitHub: Growing search trend for spatial UI and infinite canvas webview engines",
+        "Dev Community: High bookmark rates on custom canvas layout tutorials"
       ],
       "developer_pain": "high",
       "freshness": "breaking",
       "money_angle": "",
-      "story_angle": "Tired of configuring heavy local MCP wrappers just to let Claude inspect my local logs, I switched to a lightweight zero-plugin context protocol using plain URLs.",
-      "suman_angle": "Stop Over-Engineering MCP: How I Connect Web LLMs to My Local Files Using Just a URL",
+      "story_angle": "After drowning in 60 open tabs during a deep-dive research session, I built an infinite-canvas spatial browser view in 48 hours.",
+      "suman_angle": "How I Built an Infinite-Canvas Research Browser in JavaScript (and Ditched 60 Tabs Forever)",
       "target_keywords": [
-        "pirate context protocol",
-        "lightweight mcp alternative",
-        "connect llm to local files",
-        "cursor ai local context"
+        "infinite canvas browser",
+        "canvas api workspace",
+        "frontend spatial ui tutorial"
       ],
-      "competing_articles": "Most AI workflow posts push heavy corporate LangChain or official MCP daemons; this offers a minimalist 60-line setup that works straight from the browser.",
+      "competing_articles": "Most UI posts discuss conceptual design systems, whereas this provides a concrete 2D pan/zoom viewport manager with embedded frame navigation.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-          "what_to_cite": "Using simple URI-based context exchanges to let any standard browser LLM read and update local files without browser extensions or complex background daemons."
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "url": "https://news.ycombinator.com/item?id=50975131",
+          "what_to_cite": "Cite solo developer John's concept of replacing standard tab bars with spatial canvas-like UIs for deep exploration."
         }
       ]
     },
     {
-      "topic": "Building an Autonomous Market Sentiment Pipeline with Web Scraping and Local Small Models",
+      "topic": "Automating Multi-Page Document Ingestion and Web Extraction for Local RAG Using Firecrawl",
       "category": "D",
       "category_name": "AI Automation Across Domains",
-      "virality_score": 87,
-      "analysis": "Automating financial market and brand intelligence using free open data and local AI is a perennial high-performer on Medium. This tutorial walks through building an automated HN and media sentiment monitor that tracks competitor LLM reception without burning OpenAI credits. It combines scheduled scraping with deterministic scoring pipelines to produce daily Slack market intelligence briefs.",
+      "virality_score": 91,
+      "analysis": "AI documentation ingestion is an operational bottleneck across dev and research teams who spend hours manually parsing messy web pages for agents. Firecrawl's open-source release spiked to 228k stars/downloads on GitHub, creating massive immediate demand for practical pipelines. This article bridges web extraction directly into structured JSON for downstream knowledge bases without third-party SaaS lock-in.",
       "cross_source_signals": [
-        "Hacker News Show HN: Tracking HN sentiment on AI labs (500 points, 247 comments)",
-        "GitHub: Influx of automated sentiment analysis pipelines using local SLMs",
-        "Hacker News discussion: Automated scraping and MiFID II free stock APIs"
+        "GitHub: firecrawl/firecrawl trending as top TypeScript agent infrastructure (228k metric)",
+        "Hacker News: 470 comments on 'Ask HN: What tools are you using to avoid AI lock in?'",
+        "Developer Forums: Active demand for reliable markdown extraction that preserves tabular data"
       ],
-      "developer_pain": "medium",
+      "developer_pain": "high",
       "freshness": "fresh",
-      "money_angle": "Replacing $300/mo social listening SaaS subscriptions (Brandwatch/Mention) with a self-hosted script",
-      "story_angle": "Instead of paying hundreds for brand monitoring tools, I built a 90-line Python worker that scrapes tech forums and generates daily sentiment vectors for free.",
-      "suman_angle": "I Built an Automated Competitor Sentiment Tracker in 90 Lines of Python (Zero API Bills)",
+      "money_angle": "Eliminates $200/mo crawling and scraping subscription bills by using self-hosted open-source scrapers.",
+      "story_angle": "Tired of our internal search bot hallucinating over malformed HTML docs, I automated our entire doc-ingestion pipeline into clean Markdown with Firecrawl.",
+      "suman_angle": "Automating Knowledge Base Extraction: How I Cleaned and Ingested 500 Web Docs into Local Markdown",
       "target_keywords": [
-        "ai sentiment analysis python",
-        "hacker news scraper sentiment",
-        "automated financial news brief",
-        "self-hosted market intelligence"
+        "firecrawl tutorial",
+        "rag web scraper python",
+        "llm document automation"
       ],
-      "competing_articles": "Existing sentiment analysis tutorials use outdated VADER libraries or expensive GPT-4 calls; this shows a modern pipeline running on quantized local models.",
+      "competing_articles": "Most web scraping tutorials stop at raw BeautifulSoup soup extraction; this shows automated clean Markdown conversion tailored for LLM context windows.",
+      "real_story_evidence": [
+        {
+          "source": "GitHub Trending",
+          "title": "firecrawl/firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "what_to_cite": "Reference Firecrawl's architecture designed specifically to turn messy websites into clean, agent-ready LLM context."
+        }
+      ]
+    },
+    {
+      "topic": "Replacing Heavy TeX Toolchains with Weavon for Instant Serverless PDF Invoicing",
+      "category": "G",
+      "category_name": "Software Architecture Insight",
+      "virality_score": 87,
+      "analysis": "PDF generation in microservices is notoriously painful due to heavy multi-gigabyte LaTeX runtimes and bloated Pandoc distributions. Weavon launched on Hacker News (351 points, 175 comments) offering a 9.3 MB standalone Rust binary that drops PDF build time by 15-50x. Software architecture posts on eliminating bloat and cold-start overhead consistently outperform on Medium.",
+      "cross_source_signals": [
+        "Hacker News: Show HN Weavon reached 351 points and 175 comments within 24 hours",
+        "GitHub: Rapid adoption of Rust-based lightweight document converters without TeX dependencies",
+        "DevOps Discussions: Continual complaints regarding Docker images exploding past 1GB just for PDF generation"
+      ],
+      "developer_pain": "high",
+      "freshness": "breaking",
+      "money_angle": "Cuts Docker image sizes from 1.2 GB to 25 MB and reduces serverless invocation memory costs by 80%.",
+      "story_angle": "Our invoice microservice kept timing out because Pandoc and TeX bloated our container to 1.2 GB\u2014so I replaced the entire pipeline with a 9.3 MB Rust binary.",
+      "suman_angle": "Why We Ditched Pandoc and LaTeX: Replacing a 1.2 GB Docker Image with a 9.3 MB Rust Converter",
+      "target_keywords": [
+        "weavon rust",
+        "fast pdf generation without tex",
+        "pandoc replacement docker"
+      ],
+      "competing_articles": "Existing guides either rely on headless Chromium (resource hog) or LaTeX installs (enormous images); this gives exact benchmarks and a minimal CI/CD setup.",
       "real_story_evidence": [
         {
           "source": "Hacker News (Show HN)",
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "what_to_cite": "Real-time automated sentiment tracking engine indexing Hacker News threads across major AI providers without relying on proprietary sentiment APIs."
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "what_to_cite": "Cite the 9.3 MB binary footprint, 15-50x speed increase, and native PDF generation without needing TeX/LaTeX."
         }
       ]
     }
   ],
   "success_stories": [
+    {
+      "source": "show_hn",
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "signal": "237 points \u00b7 103 comments",
+      "snippet": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I reti"
+    },
     {
       "source": "show_hn",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
@@ -162,15 +166,8 @@
       "source": "show_hn",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
-      "signal": "490 points \u00b7 217 comments",
+      "signal": "491 points \u00b7 217 comments",
       "snippet": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w"
-    },
-    {
-      "source": "show_hn",
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "signal": "285 points \u00b7 122 comments",
-      "snippet": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, seri"
     },
     {
       "source": "show_hn",
@@ -195,10 +192,10 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "signal": "249 points \u00b7 89 comments",
-      "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two "
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "signal": "289 points \u00b7 127 comments",
+      "snippet": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, seri"
     },
     {
       "source": "show_hn",
@@ -223,17 +220,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "signal": "294 points \u00b7 96 comments",
-      "snippet": ""
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "signal": "257 points \u00b7 92 comments",
+      "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two "
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "signal": "262 points \u00b7 69 comments",
-      "snippet": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
+      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "signal": "227 points \u00b7 43 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -244,17 +241,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "signal": "247 points \u00b7 56 comments",
-      "snippet": ""
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "signal": "263 points \u00b7 69 comments",
+      "snippet": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
     },
     {
       "source": "show_hn",
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "signal": "191 points \u00b7 54 comments",
-      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens"
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "signal": "247 points \u00b7 57 comments",
+      "snippet": ""
     },
     {
       "source": "show_hn",
@@ -265,17 +262,17 @@
     },
     {
       "source": "show_hn",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "signal": "238 points \u00b7 102 comments",
-      "snippet": ""
-    },
-    {
-      "source": "show_hn",
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "url": "https://mightycamera.com/pro",
       "signal": "234 points \u00b7 77 comments",
       "snippet": ""
+    },
+    {
+      "source": "show_hn",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "signal": "234 points \u00b7 28 comments",
+      "snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we wo"
     }
   ]
 }
